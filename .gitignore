@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 results/*.joblib
 .pytest_cache/
+results/demo_inputs/

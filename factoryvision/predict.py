@@ -1,15 +1,16 @@
 """Run inference on one washer image. Load only trusted, locally trained models."""
 import argparse,json
 from pathlib import Path
-import joblib,numpy as np
+import numpy as np
 from PIL import Image,ImageOps
 from .features import raw_features,geometry_features,corrected_geometry_features
 from .metrics import decide
 from .policy import fixture_quality,selective_decide
+from .artifacts import load_artifacts
 
 def predict(image,artifact,policy=None):
+    if image.size!=(64,64): raise ValueError("expected 64x64 grayscale image; no automatic cropping")
     im=ImageOps.exif_transpose(image).convert("L")
-    if im.size!=(64,64): raise ValueError("expected 64x64 grayscale image; no automatic cropping")
     a=np.asarray(im)
     # Reject degenerate/blank inputs rather than implying reliable classification.
     if np.percentile(a,95)-np.percentile(a,5)<15:
@@ -34,8 +35,7 @@ def main():
     p.add_argument("image",type=Path); p.add_argument("--model",type=Path,default=Path("results/model.joblib"))
     p.add_argument("--policy",type=Path,help="optional locally generated three-way policy JSON")
     args=p.parse_args()
-    artifact=joblib.load(args.model)
-    policy=json.loads(args.policy.read_text()) if args.policy else None
+    artifact,policy,_=load_artifacts(args.model,args.policy)
     with Image.open(args.image) as im: result=predict(im,artifact,policy)
     print(json.dumps(result,indent=2))
 

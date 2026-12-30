@@ -7,6 +7,7 @@ from .data import dataset,render,LABELS
 from .features import raw_features,geometry_features,corrected_geometry_features
 from .metrics import decide
 from .policy import fixture_quality,selective_decide,selective_summary
+from .artifacts import sha256_file
 
 def scores(images,artifact):
     f={"raw":raw_features,"geometry":geometry_features,"corrected":corrected_geometry_features}[artifact["feature_type"]]
@@ -56,7 +57,7 @@ def run(output=Path("results"),per_class=250):
     pred=selective_decide(ip,classes,a,r,e)
     result["invalid_challenge"]={k:{"n":int((cats==k).sum()),"reviewed":int(((cats==k)&(pred=="review")).sum()),"fixture_flagged":int(((cats==k)&~e).sum())} for k in sorted(set(cats))}
     (output/"selective_metrics.json").write_text(json.dumps(result,indent=2)+"\n")
-    (output/"selective_policy.json").write_text(json.dumps({"accept":a,"reject":r,"fixture_gate":True,"feature_type":artifact["feature_type"]},indent=2)+"\n")
+    (output/"selective_policy.json").write_text(json.dumps({"accept":a,"reject":r,"fixture_gate":True,"feature_type":artifact["feature_type"],"model_sha256":sha256_file(output/"review_model.joblib")},indent=2)+"\n")
     print(json.dumps({k:v for k,v in result.items() if k!="validation_candidates"},indent=2))
 
 if __name__=="__main__":

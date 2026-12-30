@@ -47,3 +47,12 @@ Deadline: 2026-12-31 06:00 Asia/Bangkok. No paid services, confidential data or 
 - Tested 200 intentionally invalid procedural inputs (blank, noise, rectangles, cropped and multiple parts); all 200 flagged by the fixture gate. This limited challenge is not evidence of arbitrary-photo/OOD reliability.
 - Expanded split disjointness and metric/decision tests. All 15 automated tests passed after generating the model and policy. Tested CLI inference separately.
 - Next: make a batch inspection CSV tool with safe error handling; distinguish missing files, invalid dimensions, unreadable images and human-review workload. Add model/policy provenance verification and document confidence limits.
+
+## Round 5 — batch inspection and artifact provenance (01:49–01:52 ICT)
+- Added non-recursive folder or explicit file-list batch inference. Produces one CSV row per unique input, stable decision counts and manual follow-up count as JSON; includes input paths and scores where available.
+- Invalid dimensions, missing or unreadable images return ERROR, while blank/uncertain images return REVIEW. Model-level exceptions are not treated as ordinary bad images. Formula-like CSV cells are escaped; report publication uses a sibling temporary file and never replaces an existing report.
+- Linked generated selective policy to the exact local model using SHA-256 and checks before deserialization. Matching hashes identify bytes, not trust. Regenerate the policy for every locally retrained model; never load untrusted joblib files.
+- Executed actual batch CLI on 12 synthetic images plus 4 deliberately problematic inputs: OK=3, NG=9, REVIEW=1, ERROR=3, 16 CSV data rows; 75% automatic coverage on this deliberately mixed operational challenge. All 12 valid examples were correctly classified, but they are illustrative, not a statistical test set. Exit 3 correctly signaled manual follow-up with report written.
+- Automated tests 21/21 passed, including mismatch rejection before model load, CSV formula handling, no report overwrite, and mixed file handling. Python compiled successfully; added a reproducible demo command.
+- Limitation: atomic no-overwrite publication requires a filesystem supporting hard links; use a normal local NTFS/ext4/APFS path. Batch paths are local; do not publish reports with sensitive production paths or serial numbers. Results are not for production control.
+- Next: quantify binomial uncertainty, prevalence sensitivity and decision-policy tradeoffs; add a visual review report or interactive demonstration after auditing data/provenance.

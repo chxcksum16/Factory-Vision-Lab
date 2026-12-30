@@ -1,0 +1,17 @@
+file,decision,predicted_label,reason,ok_score,score_missing_hole,score_offset_hole,score_scratch
+examples/missing_hole_1.png,NG,missing_hole,,2.6e-05,0.999961,8e-06,6e-06
+examples/missing_hole_2.png,NG,missing_hole,,4.1e-05,0.99993,1.3e-05,1.6e-05
+examples/missing_hole_3.png,NG,missing_hole,,2.5e-05,0.99996,8e-06,7e-06
+examples/offset_hole_1.png,NG,offset_hole,,1.5e-05,2e-06,0.999978,5e-06
+examples/offset_hole_2.png,NG,offset_hole,,5e-06,2e-06,0.999985,8e-06
+examples/offset_hole_3.png,NG,offset_hole,,7e-06,2e-06,0.999985,6e-06
+examples/ok_1.png,OK,ok,,0.999955,3e-06,5e-06,3.7e-05
+examples/ok_2.png,OK,ok,,0.999953,7e-06,8e-06,3.3e-05
+examples/ok_3.png,OK,ok,,0.999922,7e-06,9e-06,6.2e-05
+examples/scratch_1.png,NG,scratch,,5e-06,2e-06,2e-06,0.999992
+examples/scratch_2.png,NG,scratch,,7.3e-05,7e-06,7e-06,0.999913
+examples/scratch_3.png,NG,scratch,,2e-06,2e-06,2e-06,0.999994
+results/demo_inputs/blank.png,REVIEW,,insufficient image contrast,,,,
+results/demo_inputs/wrong_size.png,ERROR,,expected 64x64 image,,,,
+results/demo_inputs/corrupt.png,ERROR,,unreadable image,,,,
+results/demo_inputs/missing.png,ERROR,,file not found,,,,

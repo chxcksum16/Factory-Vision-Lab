@@ -42,9 +42,21 @@ python -m factoryvision.review
 python -m factoryvision.selective
 python -m unittest discover -s tests -v
 python -m factoryvision.predict examples/scratch_1.png --model results/review_model.joblib --policy results/selective_policy.json
+python -m factoryvision.batch examples --output results/inspection.csv
 ```
 
-Train before predicting. Model artifacts are generated locally rather than downloading executable serialized models. The inference command accepts 64×64 inputs; arbitrary photos are intentionally out of scope. Load only trusted locally generated joblib files.
+Train before predicting. Model artifacts are generated locally rather than downloading executable serialized models. The inference command accepts 64×64 inputs; arbitrary photos are intentionally out of scope. Load only trusted locally generated joblib files. The policy records a SHA-256 fingerprint of the exact local model; rerun `factoryvision.selective` after training a new model. A matching hash is not proof that a serialized model is safe.
+
+## Batch inspection
+
+```bash
+python -m factoryvision.batch examples --output results/inspection.csv
+python -m factoryvision.batch_demo --output results/mixed_demo.csv
+```
+
+Pass explicit image files and/or directories (non-recursive). The report includes each file, decision (OK, NG, REVIEW or ERROR), optional subtype, reason and class scores where available. The command prints a JSON count summary and returns code 3 if any row requires manual follow-up, code 0 for all automatic decisions, and code 2 for CLI/configuration errors. Choose a new filename for each run; existing reports are never overwritten. Report publication requires a filesystem supporting hard links.
+
+[Example CSV](results/batch_example.csv) and [summary](results/batch_summary.json): 16 inputs, including 12 synthetic components, a blank image, wrong dimensions, an unreadable file and a missing file. This is a functional example, not a benchmark. Do not publish confidential production inputs or reports.
 
 ## Results
 

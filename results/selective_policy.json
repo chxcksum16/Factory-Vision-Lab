@@ -2,5 +2,6 @@
   "accept": 0.99,
   "reject": 0.5,
   "fixture_gate": true,
-  "feature_type": "corrected"
+  "feature_type": "corrected",
+  "model_sha256": "4e141c4c6dbc04b91912099c5d5181ce29902a4a92d5d9f1f283ee3f10ff33b9"
 }

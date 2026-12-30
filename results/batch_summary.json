@@ -1,0 +1,18 @@
+{
+  "total": 16,
+  "counts": {
+    "OK": 3,
+    "NG": 9,
+    "REVIEW": 1,
+    "ERROR": 3
+  },
+  "automatic_coverage": 0.75,
+  "follow_up_required": 4,
+  "model_sha256": "4e141c4c6dbc04b91912099c5d5181ce29902a4a92d5d9f1f283ee3f10ff33b9",
+  "policy": {
+    "accept": 0.99,
+    "reject": 0.5
+  },
+  "report": "results/batch_example.csv",
+  "warning": "Research prototype on synthetic images only. REVIEW and ERROR require manual follow-up."
+}
