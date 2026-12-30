@@ -69,7 +69,7 @@ A validation-selected policy can abstain on uncertain or off-fixture inputs rath
 | Nominal | 99.50% | 99.90% | 1 → 0 | 2 → 1 |
 | Shifted | 95.80% | 99.58% | 3 → 1 | 9 → 3 |
 
-The remaining 5 nominal and 42 shifted images require human review; abstentions are not counted as correct. All 200 deliberately invalid synthetic examples in a five-category challenge were flagged for review. This does not establish reliable arbitrary-photo detection. See [selective metrics](results/selective_metrics.json).
+The remaining 5 nominal and 42 shifted images require human review; abstentions are not counted as correct. All 200 deliberately invalid synthetic examples in a five-category challenge were flagged for review. This does not establish reliable arbitrary-photo detection. See [selective metrics](results/selective_metrics.json) and the [preliminary statistical interpretation](results/PRELIMINARY_AUDIT.md), which explains confidence intervals and hypothetical review workload.
 
 ### Prior paired experiment
 
