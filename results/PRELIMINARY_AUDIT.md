@@ -1,6 +1,6 @@
 # Preliminary statistical interpretation
 
-This analysis uses only the already uploaded and verified Round 4 held-out counts. It does not retrain the model or add a new test set. The larger independent audit was interrupted by loss of the compute environment, and its results are not yet verified.
+This analysis uses only the already uploaded and verified Round 4 held-out counts. It does not retrain the model or add a new test set. The larger independent audit was initially interrupted by loss of the compute environment. It was subsequently recovered and completed; see the [larger audit](AUDIT.md). This preliminary analysis remains a historical interpretation of the earlier smaller test.
 
 ## Approximate uncertainty intervals
 

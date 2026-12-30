@@ -40,6 +40,7 @@ python -m factoryvision.improve
 python -m factoryvision.report
 python -m factoryvision.review
 python -m factoryvision.selective
+python -m factoryvision.audit
 python -m unittest discover -s tests -v
 python -m factoryvision.predict examples/scratch_1.png --model results/review_model.joblib --policy results/selective_policy.json
 python -m factoryvision.batch examples --output results/inspection.csv
@@ -59,6 +60,12 @@ Pass explicit image files and/or directories (non-recursive). The report include
 [Example CSV](results/batch_example.csv) and [summary](results/batch_summary.json): 16 inputs, including 12 synthetic components, a blank image, wrong dimensions, an unreadable file and a missing file. This is a functional example, not a benchmark. Do not publish confidential production inputs or reports.
 
 ## Results
+
+### Larger frozen-policy audit (Round 6)
+
+The frozen binary and selective policies were evaluated on 8,000 new synthetic images. In the shifted regime, selective inspection reduced escapes from 25 to 12 out of 3,000 defects, with 96.475% automatic coverage and 98.94% selective accuracy. At hypothetical 1% NG prevalence, the same conditional rates imply about 1,070 manual reviews per 10,000 parts; the simulation is not a factory forecast.
+
+[Audit report](results/AUDIT.md) · [Machine-readable audit](results/audit_metrics.json)
 
 ### Selective inspection (Round 4)
 

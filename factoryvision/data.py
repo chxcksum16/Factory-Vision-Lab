@@ -10,7 +10,7 @@ from PIL import Image
 
 SIZE = 64
 LABELS = ("ok", "missing_hole", "offset_hole", "scratch")
-SPLIT_SEEDS = {"train": 1601, "validation": 1602, "test": 1603, "shift": 1604, "train_augmented": 1605, "validation_shift": 1606, "final_test": 1607, "final_shift": 1608, "review_validation": 1609, "review_validation_shift": 1611, "review_test": 1612, "review_shift": 1613, "policy_validation": 1614, "policy_validation_shift": 1615, "policy_test": 1616, "policy_shift": 1617}
+SPLIT_SEEDS = {"train": 1601, "validation": 1602, "test": 1603, "shift": 1604, "train_augmented": 1605, "validation_shift": 1606, "final_test": 1607, "final_shift": 1608, "review_validation": 1609, "review_validation_shift": 1611, "review_test": 1612, "review_shift": 1613, "policy_validation": 1614, "policy_validation_shift": 1615, "policy_test": 1616, "policy_shift": 1617, "audit_nominal": 1619, "audit_shift": 1620}
 
 def render(label: str, rng: np.random.Generator, shifted=False):
     if label not in LABELS:
@@ -63,7 +63,7 @@ def dataset(split, per_class):
     if split not in SPLIT_SEEDS or per_class < 1:
         raise ValueError("invalid split or sample count")
     rng = np.random.default_rng(SPLIT_SEEDS[split])
-    pairs=[(render(label,rng,split in {"shift","train_augmented","validation_shift","final_shift","review_validation_shift","review_shift","policy_validation_shift","policy_shift"}), label) for label in LABELS for _ in range(per_class)]
+    pairs=[(render(label,rng,split in {"shift","train_augmented","validation_shift","final_shift","review_validation_shift","review_shift","policy_validation_shift","policy_shift","audit_shift"}), label) for label in LABELS for _ in range(per_class)]
     order=rng.permutation(len(pairs))
     return np.stack([pairs[i][0] for i in order]),np.array([pairs[i][1] for i in order])
 

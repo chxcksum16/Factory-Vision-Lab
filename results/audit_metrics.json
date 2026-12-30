@@ -1,0 +1,1107 @@
+{
+  "model_sha256": "4e141c4c6dbc04b91912099c5d5181ce29902a4a92d5d9f1f283ee3f10ff33b9",
+  "policy": {
+    "accept": 0.99,
+    "reject": 0.5
+  },
+  "per_class": 1000,
+  "audit": {
+    "audit_nominal": {
+      "binary": {
+        "summary": {
+          "n": 4000,
+          "coverage": 1.0,
+          "review_rate": 0.0,
+          "selective_accuracy": 0.99775,
+          "defect_escape_rate": 0.0003333333333333333,
+          "false_reject_rate": 0.002,
+          "escapes": 1,
+          "false_rejects": 2,
+          "reviews": 0,
+          "good_reviews": 0,
+          "defect_reviews": 0
+        },
+        "class_counts": {
+          "ok": {
+            "n": 1000,
+            "ok": {
+              "count": 998,
+              "n": 1000,
+              "rate": 0.998,
+              "ci95": [
+                0.9927941610885425,
+                0.9997576988831227
+              ]
+            },
+            "ng": {
+              "count": 2,
+              "n": 1000,
+              "rate": 0.002,
+              "ci95": [
+                0.00024230111687723198,
+                0.007205838911457497
+              ]
+            },
+            "review": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "correct_subtype": {
+              "count": 998,
+              "n": 1000,
+              "rate": 0.998,
+              "ci95": [
+                0.9927941610885425,
+                0.9997576988831227
+              ]
+            }
+          },
+          "missing_hole": {
+            "n": 1000,
+            "ok": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "ng": {
+              "count": 1000,
+              "n": 1000,
+              "rate": 1.0,
+              "ci95": [
+                0.9963179161031344,
+                1.0
+              ]
+            },
+            "review": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "correct_subtype": {
+              "count": 1000,
+              "n": 1000,
+              "rate": 1.0,
+              "ci95": [
+                0.9963179161031344,
+                1.0
+              ]
+            }
+          },
+          "offset_hole": {
+            "n": 1000,
+            "ok": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "ng": {
+              "count": 1000,
+              "n": 1000,
+              "rate": 1.0,
+              "ci95": [
+                0.9963179161031344,
+                1.0
+              ]
+            },
+            "review": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "correct_subtype": {
+              "count": 999,
+              "n": 1000,
+              "rate": 0.999,
+              "ci95": [
+                0.9944410757201734,
+                0.9999746825125088
+              ]
+            }
+          },
+          "scratch": {
+            "n": 1000,
+            "ok": {
+              "count": 1,
+              "n": 1000,
+              "rate": 0.001,
+              "ci95": [
+                2.5317487491294065e-05,
+                0.005558924279826672
+              ]
+            },
+            "ng": {
+              "count": 999,
+              "n": 1000,
+              "rate": 0.999,
+              "ci95": [
+                0.9944410757201734,
+                0.9999746825125088
+              ]
+            },
+            "review": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "correct_subtype": {
+              "count": 994,
+              "n": 1000,
+              "rate": 0.994,
+              "ci95": [
+                0.9869865767290255,
+                0.9977950175148487
+              ]
+            }
+          }
+        },
+        "uncertainty": {
+          "escape": {
+            "count": 1,
+            "n": 3000,
+            "rate": 0.0003333333333333333,
+            "ci95": [
+              8.439233717563411e-06,
+              0.001855799994491922
+            ]
+          },
+          "false_reject": {
+            "count": 2,
+            "n": 1000,
+            "rate": 0.002,
+            "ci95": [
+              0.00024230111687723198,
+              0.007205838911457497
+            ]
+          },
+          "review": {
+            "count": 0,
+            "n": 4000,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0009217947494830555
+            ]
+          }
+        },
+        "prevalence_scenarios": [
+          {
+            "prevalence": 0.001,
+            "total": 10000,
+            "expected_auto_accept": 9970.023333333333,
+            "expected_auto_reject": 29.976666666666667,
+            "expected_review": 0.0,
+            "expected_escapes": 0.0033333333333333335,
+            "expected_false_rejects": 19.98,
+            "accepted_defect_fraction": 3.343355598967171e-07,
+            "illustrative_cost": 20.013333333333335
+          },
+          {
+            "prevalence": 0.01,
+            "total": 10000,
+            "expected_auto_accept": 9880.233333333334,
+            "expected_auto_reject": 119.76666666666667,
+            "expected_review": 0.0,
+            "expected_escapes": 0.03333333333333333,
+            "expected_false_rejects": 19.8,
+            "accepted_defect_fraction": 3.3737394865843247e-06,
+            "illustrative_cost": 20.133333333333333
+          },
+          {
+            "prevalence": 0.05,
+            "total": 10000,
+            "expected_auto_accept": 9481.166666666666,
+            "expected_auto_reject": 518.8333333333333,
+            "expected_review": 0.0,
+            "expected_escapes": 0.16666666666666669,
+            "expected_false_rejects": 19.0,
+            "accepted_defect_fraction": 1.7578708668061245e-05,
+            "illustrative_cost": 20.666666666666668
+          },
+          {
+            "prevalence": 0.1,
+            "total": 10000,
+            "expected_auto_accept": 8982.333333333334,
+            "expected_auto_reject": 1017.6666666666666,
+            "expected_review": 0.0,
+            "expected_escapes": 0.33333333333333337,
+            "expected_false_rejects": 18.0,
+            "accepted_defect_fraction": 3.710988236167292e-05,
+            "illustrative_cost": 21.333333333333336
+          },
+          {
+            "prevalence": 0.25,
+            "total": 10000,
+            "expected_auto_accept": 7485.833333333333,
+            "expected_auto_reject": 2514.166666666666,
+            "expected_review": 0.0,
+            "expected_escapes": 0.8333333333333333,
+            "expected_false_rejects": 15.0,
+            "accepted_defect_fraction": 0.00011132138483802739,
+            "illustrative_cost": 23.333333333333332
+          },
+          {
+            "prevalence": 0.75,
+            "total": 10000,
+            "expected_auto_accept": 2497.5,
+            "expected_auto_reject": 7502.5,
+            "expected_review": 0.0,
+            "expected_escapes": 2.5,
+            "expected_false_rejects": 5.0,
+            "accepted_defect_fraction": 0.001001001001001001,
+            "illustrative_cost": 30.0
+          }
+        ]
+      },
+      "selective": {
+        "summary": {
+          "n": 4000,
+          "coverage": 0.997,
+          "review_rate": 0.003,
+          "selective_accuracy": 0.9987462387161484,
+          "defect_escape_rate": 0.0,
+          "false_reject_rate": 0.001,
+          "escapes": 0,
+          "false_rejects": 1,
+          "reviews": 12,
+          "good_reviews": 7,
+          "defect_reviews": 5
+        },
+        "class_counts": {
+          "ok": {
+            "n": 1000,
+            "ok": {
+              "count": 992,
+              "n": 1000,
+              "rate": 0.992,
+              "ci95": [
+                0.9842979508239253,
+                0.9965400238346707
+              ]
+            },
+            "ng": {
+              "count": 1,
+              "n": 1000,
+              "rate": 0.001,
+              "ci95": [
+                2.5317487491294065e-05,
+                0.005558924279826672
+              ]
+            },
+            "review": {
+              "count": 7,
+              "n": 1000,
+              "rate": 0.007,
+              "ci95": [
+                0.0028188587596205245,
+                0.014369194978918632
+              ]
+            },
+            "correct_subtype": {
+              "count": 992,
+              "n": 1000,
+              "rate": 0.992,
+              "ci95": [
+                0.9842979508239253,
+                0.9965400238346707
+              ]
+            }
+          },
+          "missing_hole": {
+            "n": 1000,
+            "ok": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "ng": {
+              "count": 1000,
+              "n": 1000,
+              "rate": 1.0,
+              "ci95": [
+                0.9963179161031344,
+                1.0
+              ]
+            },
+            "review": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "correct_subtype": {
+              "count": 1000,
+              "n": 1000,
+              "rate": 1.0,
+              "ci95": [
+                0.9963179161031344,
+                1.0
+              ]
+            }
+          },
+          "offset_hole": {
+            "n": 1000,
+            "ok": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "ng": {
+              "count": 999,
+              "n": 1000,
+              "rate": 0.999,
+              "ci95": [
+                0.9944410757201734,
+                0.9999746825125088
+              ]
+            },
+            "review": {
+              "count": 1,
+              "n": 1000,
+              "rate": 0.001,
+              "ci95": [
+                2.5317487491294065e-05,
+                0.005558924279826672
+              ]
+            },
+            "correct_subtype": {
+              "count": 999,
+              "n": 1000,
+              "rate": 0.999,
+              "ci95": [
+                0.9944410757201734,
+                0.9999746825125088
+              ]
+            }
+          },
+          "scratch": {
+            "n": 1000,
+            "ok": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "ng": {
+              "count": 996,
+              "n": 1000,
+              "rate": 0.996,
+              "ci95": [
+                0.9897903353160701,
+                0.9989090920122741
+              ]
+            },
+            "review": {
+              "count": 4,
+              "n": 1000,
+              "rate": 0.004,
+              "ci95": [
+                0.0010909079877259717,
+                0.010209664683929871
+              ]
+            },
+            "correct_subtype": {
+              "count": 992,
+              "n": 1000,
+              "rate": 0.992,
+              "ci95": [
+                0.9842979508239253,
+                0.9965400238346707
+              ]
+            }
+          }
+        },
+        "uncertainty": {
+          "escape": {
+            "count": 0,
+            "n": 3000,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0012288708038255115
+            ]
+          },
+          "false_reject": {
+            "count": 1,
+            "n": 1000,
+            "rate": 0.001,
+            "ci95": [
+              2.5317487491294065e-05,
+              0.005558924279826672
+            ]
+          },
+          "review": {
+            "count": 12,
+            "n": 4000,
+            "rate": 0.003,
+            "ci95": [
+              0.0015510748538565561,
+              0.00523452628594769
+            ]
+          }
+        },
+        "prevalence_scenarios": [
+          {
+            "prevalence": 0.001,
+            "total": 10000,
+            "expected_auto_accept": 9910.08,
+            "expected_auto_reject": 19.973333333333336,
+            "expected_review": 69.94666666666666,
+            "expected_escapes": 0.0,
+            "expected_false_rejects": 9.99,
+            "accepted_defect_fraction": 0.0,
+            "illustrative_cost": 44.96333333333333
+          },
+          {
+            "prevalence": 0.01,
+            "total": 10000,
+            "expected_auto_accept": 9820.8,
+            "expected_auto_reject": 109.73333333333332,
+            "expected_review": 69.46666666666667,
+            "expected_escapes": 0.0,
+            "expected_false_rejects": 9.9,
+            "accepted_defect_fraction": 0.0,
+            "illustrative_cost": 44.63333333333333
+          },
+          {
+            "prevalence": 0.05,
+            "total": 10000,
+            "expected_auto_accept": 9423.999999999998,
+            "expected_auto_reject": 508.66666666666663,
+            "expected_review": 67.33333333333333,
+            "expected_escapes": 0.0,
+            "expected_false_rejects": 9.5,
+            "accepted_defect_fraction": 0.0,
+            "illustrative_cost": 43.166666666666664
+          },
+          {
+            "prevalence": 0.1,
+            "total": 10000,
+            "expected_auto_accept": 8928.0,
+            "expected_auto_reject": 1007.3333333333333,
+            "expected_review": 64.66666666666667,
+            "expected_escapes": 0.0,
+            "expected_false_rejects": 9.0,
+            "accepted_defect_fraction": 0.0,
+            "illustrative_cost": 41.333333333333336
+          },
+          {
+            "prevalence": 0.25,
+            "total": 10000,
+            "expected_auto_accept": 7440.0,
+            "expected_auto_reject": 2503.333333333333,
+            "expected_review": 56.66666666666667,
+            "expected_escapes": 0.0,
+            "expected_false_rejects": 7.5,
+            "accepted_defect_fraction": 0.0,
+            "illustrative_cost": 35.833333333333336
+          },
+          {
+            "prevalence": 0.75,
+            "total": 10000,
+            "expected_auto_accept": 2480.0,
+            "expected_auto_reject": 7490.0,
+            "expected_review": 30.0,
+            "expected_escapes": 0.0,
+            "expected_false_rejects": 2.5,
+            "accepted_defect_fraction": 0.0,
+            "illustrative_cost": 17.5
+          }
+        ]
+      },
+      "fixture_flagged": 4
+    },
+    "audit_shift": {
+      "binary": {
+        "summary": {
+          "n": 4000,
+          "coverage": 1.0,
+          "review_rate": 0.0,
+          "selective_accuracy": 0.98,
+          "defect_escape_rate": 0.008333333333333333,
+          "false_reject_rate": 0.047,
+          "escapes": 25,
+          "false_rejects": 47,
+          "reviews": 0,
+          "good_reviews": 0,
+          "defect_reviews": 0
+        },
+        "class_counts": {
+          "ok": {
+            "n": 1000,
+            "ok": {
+              "count": 953,
+              "n": 1000,
+              "rate": 0.953,
+              "ci95": [
+                0.9379873693066949,
+                0.9652649377332041
+              ]
+            },
+            "ng": {
+              "count": 47,
+              "n": 1000,
+              "rate": 0.047,
+              "ci95": [
+                0.03473506226679596,
+                0.06201263069330515
+              ]
+            },
+            "review": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "correct_subtype": {
+              "count": 953,
+              "n": 1000,
+              "rate": 0.953,
+              "ci95": [
+                0.9379873693066949,
+                0.9652649377332041
+              ]
+            }
+          },
+          "missing_hole": {
+            "n": 1000,
+            "ok": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "ng": {
+              "count": 1000,
+              "n": 1000,
+              "rate": 1.0,
+              "ci95": [
+                0.9963179161031344,
+                1.0
+              ]
+            },
+            "review": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "correct_subtype": {
+              "count": 1000,
+              "n": 1000,
+              "rate": 1.0,
+              "ci95": [
+                0.9963179161031344,
+                1.0
+              ]
+            }
+          },
+          "offset_hole": {
+            "n": 1000,
+            "ok": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "ng": {
+              "count": 1000,
+              "n": 1000,
+              "rate": 1.0,
+              "ci95": [
+                0.9963179161031344,
+                1.0
+              ]
+            },
+            "review": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "correct_subtype": {
+              "count": 997,
+              "n": 1000,
+              "rate": 0.997,
+              "ci95": [
+                0.9912579767615217,
+                0.9993809000683505
+              ]
+            }
+          },
+          "scratch": {
+            "n": 1000,
+            "ok": {
+              "count": 25,
+              "n": 1000,
+              "rate": 0.025,
+              "ci95": [
+                0.01624253569688223,
+                0.03668482305192304
+              ]
+            },
+            "ng": {
+              "count": 975,
+              "n": 1000,
+              "rate": 0.975,
+              "ci95": [
+                0.963315176948077,
+                0.9837574643031177
+              ]
+            },
+            "review": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "correct_subtype": {
+              "count": 970,
+              "n": 1000,
+              "rate": 0.97,
+              "ci95": [
+                0.9574485975299709,
+                0.9796695143168904
+              ]
+            }
+          }
+        },
+        "uncertainty": {
+          "escape": {
+            "count": 25,
+            "n": 3000,
+            "rate": 0.008333333333333333,
+            "ci95": [
+              0.005399945333076352,
+              0.012277219701553642
+            ]
+          },
+          "false_reject": {
+            "count": 47,
+            "n": 1000,
+            "rate": 0.047,
+            "ci95": [
+              0.03473506226679596,
+              0.06201263069330515
+            ]
+          },
+          "review": {
+            "count": 0,
+            "n": 4000,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0009217947494830555
+            ]
+          }
+        },
+        "prevalence_scenarios": [
+          {
+            "prevalence": 0.001,
+            "total": 10000,
+            "expected_auto_accept": 9520.553333333333,
+            "expected_auto_reject": 479.4466666666667,
+            "expected_review": 0.0,
+            "expected_escapes": 0.08333333333333334,
+            "expected_false_rejects": 469.53000000000003,
+            "accepted_defect_fraction": 8.752992648186415e-06,
+            "illustrative_cost": 470.36333333333334
+          },
+          {
+            "prevalence": 0.01,
+            "total": 10000,
+            "expected_auto_accept": 9435.533333333333,
+            "expected_auto_reject": 564.4666666666667,
+            "expected_review": 0.0,
+            "expected_escapes": 0.8333333333333333,
+            "expected_false_rejects": 465.3,
+            "accepted_defect_fraction": 8.831862533826034e-05,
+            "illustrative_cost": 473.6333333333333
+          },
+          {
+            "prevalence": 0.05,
+            "total": 10000,
+            "expected_auto_accept": 9057.666666666664,
+            "expected_auto_reject": 942.3333333333334,
+            "expected_review": 0.0,
+            "expected_escapes": 4.166666666666667,
+            "expected_false_rejects": 446.49999999999994,
+            "accepted_defect_fraction": 0.0004600154565193392,
+            "illustrative_cost": 488.16666666666663
+          },
+          {
+            "prevalence": 0.1,
+            "total": 10000,
+            "expected_auto_accept": 8585.333333333334,
+            "expected_auto_reject": 1414.6666666666667,
+            "expected_review": 0.0,
+            "expected_escapes": 8.333333333333334,
+            "expected_false_rejects": 423.00000000000006,
+            "accepted_defect_fraction": 0.0009706476160894549,
+            "illustrative_cost": 506.33333333333337
+          },
+          {
+            "prevalence": 0.25,
+            "total": 10000,
+            "expected_auto_accept": 7168.333333333333,
+            "expected_auto_reject": 2831.666666666667,
+            "expected_review": 0.0,
+            "expected_escapes": 20.833333333333332,
+            "expected_false_rejects": 352.50000000000006,
+            "accepted_defect_fraction": 0.0029063008602650546,
+            "illustrative_cost": 560.8333333333334
+          },
+          {
+            "prevalence": 0.75,
+            "total": 10000,
+            "expected_auto_accept": 2445.0,
+            "expected_auto_reject": 7554.999999999999,
+            "expected_review": 0.0,
+            "expected_escapes": 62.5,
+            "expected_false_rejects": 117.5,
+            "accepted_defect_fraction": 0.02556237218813906,
+            "illustrative_cost": 742.5
+          }
+        ]
+      },
+      "selective": {
+        "summary": {
+          "n": 4000,
+          "coverage": 0.96475,
+          "review_rate": 0.03525,
+          "selective_accuracy": 0.9893754858771703,
+          "defect_escape_rate": 0.004,
+          "false_reject_rate": 0.021,
+          "escapes": 12,
+          "false_rejects": 21,
+          "reviews": 141,
+          "good_reviews": 108,
+          "defect_reviews": 33
+        },
+        "class_counts": {
+          "ok": {
+            "n": 1000,
+            "ok": {
+              "count": 871,
+              "n": 1000,
+              "rate": 0.871,
+              "ci95": [
+                0.8486285846850438,
+                0.8911594287937652
+              ]
+            },
+            "ng": {
+              "count": 21,
+              "n": 1000,
+              "rate": 0.021,
+              "ci95": [
+                0.013045192290387685,
+                0.0319223351804155
+              ]
+            },
+            "review": {
+              "count": 108,
+              "n": 1000,
+              "rate": 0.108,
+              "ci95": [
+                0.08943903298240023,
+                0.12890376087999794
+              ]
+            },
+            "correct_subtype": {
+              "count": 871,
+              "n": 1000,
+              "rate": 0.871,
+              "ci95": [
+                0.8486285846850438,
+                0.8911594287937652
+              ]
+            }
+          },
+          "missing_hole": {
+            "n": 1000,
+            "ok": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "ng": {
+              "count": 995,
+              "n": 1000,
+              "rate": 0.995,
+              "ci95": [
+                0.9883705294401879,
+                0.9983745804824372
+              ]
+            },
+            "review": {
+              "count": 5,
+              "n": 1000,
+              "rate": 0.005,
+              "ci95": [
+                0.0016254195175627604,
+                0.011629470559812147
+              ]
+            },
+            "correct_subtype": {
+              "count": 995,
+              "n": 1000,
+              "rate": 0.995,
+              "ci95": [
+                0.9883705294401879,
+                0.9983745804824372
+              ]
+            }
+          },
+          "offset_hole": {
+            "n": 1000,
+            "ok": {
+              "count": 0,
+              "n": 1000,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.003682083896865671
+              ]
+            },
+            "ng": {
+              "count": 995,
+              "n": 1000,
+              "rate": 0.995,
+              "ci95": [
+                0.9883705294401879,
+                0.9983745804824372
+              ]
+            },
+            "review": {
+              "count": 5,
+              "n": 1000,
+              "rate": 0.005,
+              "ci95": [
+                0.0016254195175627604,
+                0.011629470559812147
+              ]
+            },
+            "correct_subtype": {
+              "count": 992,
+              "n": 1000,
+              "rate": 0.992,
+              "ci95": [
+                0.9842979508239253,
+                0.9965400238346707
+              ]
+            }
+          },
+          "scratch": {
+            "n": 1000,
+            "ok": {
+              "count": 12,
+              "n": 1000,
+              "rate": 0.012,
+              "ci95": [
+                0.0062155255595952455,
+                0.02086767959103641
+              ]
+            },
+            "ng": {
+              "count": 965,
+              "n": 1000,
+              "rate": 0.965,
+              "ci95": [
+                0.9516576183857783,
+                0.9755024721052413
+              ]
+            },
+            "review": {
+              "count": 23,
+              "n": 1000,
+              "rate": 0.023,
+              "ci95": [
+                0.01463458232517676,
+                0.03431233761285437
+              ]
+            },
+            "correct_subtype": {
+              "count": 960,
+              "n": 1000,
+              "rate": 0.96,
+              "ci95": [
+                0.9459273031806316,
+                0.9712723747141092
+              ]
+            }
+          }
+        },
+        "uncertainty": {
+          "escape": {
+            "count": 12,
+            "n": 3000,
+            "rate": 0.004,
+            "ci95": [
+              0.002068514271318056,
+              0.006976759682170838
+            ]
+          },
+          "false_reject": {
+            "count": 21,
+            "n": 1000,
+            "rate": 0.021,
+            "ci95": [
+              0.013045192290387685,
+              0.0319223351804155
+            ]
+          },
+          "review": {
+            "count": 141,
+            "n": 4000,
+            "rate": 0.03525,
+            "ci95": [
+              0.02975187770928636,
+              0.04143970683281498
+            ]
+          }
+        },
+        "prevalence_scenarios": [
+          {
+            "prevalence": 0.001,
+            "total": 10000,
+            "expected_auto_accept": 8701.33,
+            "expected_auto_reject": 219.64000000000001,
+            "expected_review": 1079.03,
+            "expected_escapes": 0.04,
+            "expected_false_rejects": 209.79000000000002,
+            "accepted_defect_fraction": 4.5969983899013135e-06,
+            "illustrative_cost": 749.7049999999999
+          },
+          {
+            "prevalence": 0.01,
+            "total": 10000,
+            "expected_auto_accept": 8623.300000000001,
+            "expected_auto_reject": 306.4,
+            "expected_review": 1070.3,
+            "expected_escapes": 0.39999999999999997,
+            "expected_false_rejects": 207.9,
+            "accepted_defect_fraction": 4.638595433302795e-05,
+            "illustrative_cost": 747.05
+          },
+          {
+            "prevalence": 0.05,
+            "total": 10000,
+            "expected_auto_accept": 8276.499999999998,
+            "expected_auto_reject": 692.0,
+            "expected_review": 1031.5,
+            "expected_escapes": 2.0,
+            "expected_false_rejects": 199.5,
+            "accepted_defect_fraction": 0.00024164803963027854,
+            "illustrative_cost": 735.2499999999999
+          },
+          {
+            "prevalence": 0.1,
+            "total": 10000,
+            "expected_auto_accept": 7843.0,
+            "expected_auto_reject": 1174.0,
+            "expected_review": 983.0,
+            "expected_escapes": 4.0,
+            "expected_false_rejects": 189.0,
+            "accepted_defect_fraction": 0.0005100089251561902,
+            "illustrative_cost": 720.5
+          },
+          {
+            "prevalence": 0.25,
+            "total": 10000,
+            "expected_auto_accept": 6542.5,
+            "expected_auto_reject": 2620.0,
+            "expected_review": 837.5,
+            "expected_escapes": 10.0,
+            "expected_false_rejects": 157.5,
+            "accepted_defect_fraction": 0.0015284677111196026,
+            "illustrative_cost": 676.25
+          },
+          {
+            "prevalence": 0.75,
+            "total": 10000,
+            "expected_auto_accept": 2207.5,
+            "expected_auto_reject": 7440.0,
+            "expected_review": 352.49999999999994,
+            "expected_escapes": 30.0,
+            "expected_false_rejects": 52.5,
+            "accepted_defect_fraction": 0.013590033975084938,
+            "illustrative_cost": 528.7499999999999
+          }
+        ]
+      },
+      "fixture_flagged": 17
+    }
+  },
+  "assumptions": [
+    "Independent procedural seed splits; no new fitting or threshold selection.",
+    "Two-sided Clopper-Pearson 95% intervals are exact under an identical independent binomial model. Per-class intervals use homogeneous synthetic labels; pooled stratified intervals are descriptive approximations, not exact coverage guarantees.",
+    "Prevalence scenarios hold estimated class-conditional rates and equal defect subtype proportions fixed.",
+    "Expected counts may be fractional and are not forecasts or guarantees. Synthetic-domain results only."
+  ],
+  "cost_weights": {
+    "escape": 10,
+    "reject": 1,
+    "review": 0.5
+  }
+}

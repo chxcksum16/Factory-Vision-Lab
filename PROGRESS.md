@@ -62,3 +62,12 @@ Deadline: 2026-12-31 06:00 Asia/Bangkok. No paid services, confidential data or 
 - Continued independently using the verified Round 4 metrics from GitHub. Calculated approximate Wilson intervals and hypothetical prevalence sensitivity, checking endpoint formulas, symmetry, and conservation against the measured 75% NG mix.
 - Shifted selective policy: 1/750 observed escapes (nominal 95% Wilson interval 0.024%–0.751%). At hypothetical 1% NG prevalence, expected 0.13 escapes, 118.80 false rejects and 1,229.07 manual reviews per 10,000 parts if the observed class-conditional rates remain fixed. Review capacity is the major constraint in this scenario. No factory data or forecasts implied.
 - Added results/PRELIMINARY_AUDIT.md. Next: recover larger audit results if available, then validate the full audit and consider a review-capacity-aware selection on independent validation data followed by fresh holdout evaluation.
+
+## Round 6b — recovered frozen-policy audit (01:57–01:59 ICT)
+- Compute environment recovered; no completed large-audit results or running process existed. Re-ran with per-regime checkpoint publication and configuration checks to avoid repeating completed work after another interruption.
+- No refit or policy change. Evaluated fresh deterministic seeds 1619/1620, 4,000 nominal and 4,000 shifted synthetic images (1,000 per class; 3,000 defects per regime). Compared binary Round 3 and selective Round 4 on the same images.
+- Nominal selective: 99.70% coverage; 99.87% selective accuracy; 0/3,000 escapes, 1/1,000 false rejects, 12 reviews. Zero observed escapes still has 0.123% upper nominal 95% binomial interval bound.
+- Shifted selective: 96.475% coverage; 98.94% selective accuracy; escapes 25 → 12 (0.40%); false rejects 47 → 21 (2.10%); 141 reviews. Pooled stratified intervals are descriptive approximations; per-class binomial intervals assume homogeneous independent samples. See results/AUDIT.md and audit_metrics.json.
+- Hypothetical 1% defect prevalence with held-fixed shifted conditional rates: 0.40 escapes, 207.90 false rejects, 1,070.30 reviews per 10,000 parts; illustrative expected counts, not a production forecast. Rare-defect workload remains important.
+- All 25 automated tests passed after recovery. Verified both completed checkpoints, SHA256 identity of regenerated audit JSON/report on resume, class counts and scenario conservation.
+- Next: capacity-aware threshold strategy using new validation-only seeds and fresh paired test; explicit rare-prevalence assumptions and review limit.

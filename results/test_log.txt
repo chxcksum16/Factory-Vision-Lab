@@ -1,3 +1,7 @@
+test_class_counts (test_audit.AuditTests.test_class_counts) ... ok
+test_eval_zero_escapes_not_zero_upper_bound (test_audit.AuditTests.test_eval_zero_escapes_not_zero_upper_bound) ... ok
+test_interval_boundary (test_audit.AuditTests.test_interval_boundary) ... ok
+test_projection_conservation (test_audit.AuditTests.test_projection_conservation) ... ok
 test_expand_and_dedupe (test_batch.BatchTests.test_expand_and_dedupe) ... ok
 test_formula_escape (test_batch.BatchTests.test_formula_escape) ... ok
 test_mismatch_rejected_before_load (test_batch.BatchTests.test_mismatch_rejected_before_load) ... ok
@@ -21,6 +25,6 @@ test_inference (test_policy.PolicyTests.test_inference) ... ok
 test_three_way (test_policy.PolicyTests.test_three_way) ... ok
 
 ----------------------------------------------------------------------
-Ran 21 tests in 1.075s
+Ran 25 tests in 0.884s
 
 OK
