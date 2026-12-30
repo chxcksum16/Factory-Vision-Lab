@@ -1,0 +1,1133 @@
+{
+  "labels": [
+    "ok",
+    "missing_hole",
+    "offset_hole",
+    "scratch"
+  ],
+  "train_n": 4000,
+  "validation_n": 2000,
+  "selected": "augmented_gradient_boosting",
+  "validation": {
+    "augmented_random_forest": {
+      "clean": {
+        "n": 1000,
+        "accuracy": 0.995,
+        "balanced_accuracy": 0.995,
+        "macro_f1": 0.994997955895438,
+        "defect_escape_rate": 0.0,
+        "false_reject_rate": 0.0,
+        "escapes": 0,
+        "false_rejects": 0,
+        "confusion_matrix": [
+          [
+            250,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            250,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            248,
+            1
+          ],
+          [
+            0,
+            0,
+            3,
+            247
+          ]
+        ]
+      },
+      "shift": {
+        "n": 1000,
+        "accuracy": 0.926,
+        "balanced_accuracy": 0.9259999999999999,
+        "macro_f1": 0.9257385734294383,
+        "defect_escape_rate": 0.037333333333333336,
+        "false_reject_rate": 0.088,
+        "escapes": 28,
+        "false_rejects": 22,
+        "confusion_matrix": [
+          [
+            228,
+            0,
+            10,
+            12
+          ],
+          [
+            0,
+            250,
+            0,
+            0
+          ],
+          [
+            9,
+            1,
+            233,
+            7
+          ],
+          [
+            19,
+            1,
+            15,
+            215
+          ]
+        ]
+      },
+      "fit_seconds": 1.926
+    },
+    "augmented_extra_trees": {
+      "clean": {
+        "n": 1000,
+        "accuracy": 0.996,
+        "balanced_accuracy": 0.996,
+        "macro_f1": 0.996001992007968,
+        "defect_escape_rate": 0.0,
+        "false_reject_rate": 0.004,
+        "escapes": 0,
+        "false_rejects": 1,
+        "confusion_matrix": [
+          [
+            249,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            250,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            249,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            248
+          ]
+        ]
+      },
+      "shift": {
+        "n": 1000,
+        "accuracy": 0.931,
+        "balanced_accuracy": 0.9309999999999999,
+        "macro_f1": 0.9308594903479516,
+        "defect_escape_rate": 0.03866666666666667,
+        "false_reject_rate": 0.076,
+        "escapes": 29,
+        "false_rejects": 19,
+        "confusion_matrix": [
+          [
+            231,
+            0,
+            9,
+            10
+          ],
+          [
+            0,
+            250,
+            0,
+            0
+          ],
+          [
+            10,
+            1,
+            231,
+            8
+          ],
+          [
+            19,
+            1,
+            11,
+            219
+          ]
+        ]
+      },
+      "fit_seconds": 1.24
+    },
+    "augmented_gradient_boosting": {
+      "clean": {
+        "n": 1000,
+        "accuracy": 0.993,
+        "balanced_accuracy": 0.993,
+        "macro_f1": 0.9929939398311809,
+        "defect_escape_rate": 0.0013333333333333333,
+        "false_reject_rate": 0.004,
+        "escapes": 1,
+        "false_rejects": 1,
+        "confusion_matrix": [
+          [
+            249,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            250,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            248,
+            1
+          ],
+          [
+            1,
+            0,
+            3,
+            246
+          ]
+        ]
+      },
+      "shift": {
+        "n": 1000,
+        "accuracy": 0.935,
+        "balanced_accuracy": 0.9349999999999999,
+        "macro_f1": 0.9349787021510696,
+        "defect_escape_rate": 0.044,
+        "false_reject_rate": 0.052,
+        "escapes": 33,
+        "false_rejects": 13,
+        "confusion_matrix": [
+          [
+            237,
+            1,
+            4,
+            8
+          ],
+          [
+            0,
+            249,
+            1,
+            0
+          ],
+          [
+            16,
+            1,
+            227,
+            6
+          ],
+          [
+            17,
+            1,
+            10,
+            222
+          ]
+        ]
+      },
+      "fit_seconds": 4.88
+    }
+  },
+  "selected_threshold": 0.975,
+  "threshold_search": [
+    {
+      "threshold": 0.5,
+      "n": 2000,
+      "accuracy": 0.964,
+      "balanced_accuracy": 0.964,
+      "macro_f1": 0.963959581472579,
+      "defect_escape_rate": 0.021333333333333333,
+      "false_reject_rate": 0.03,
+      "escapes": 32,
+      "false_rejects": 15,
+      "confusion_matrix": [
+        [
+          485,
+          1,
+          5,
+          9
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          14,
+          2,
+          476,
+          8
+        ],
+        [
+          18,
+          1,
+          13,
+          468
+        ]
+      ]
+    },
+    {
+      "threshold": 0.525,
+      "n": 2000,
+      "accuracy": 0.9635,
+      "balanced_accuracy": 0.9635,
+      "macro_f1": 0.9634557226100006,
+      "defect_escape_rate": 0.020666666666666667,
+      "false_reject_rate": 0.032,
+      "escapes": 31,
+      "false_rejects": 16,
+      "confusion_matrix": [
+        [
+          484,
+          1,
+          6,
+          9
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          13,
+          2,
+          476,
+          9
+        ],
+        [
+          18,
+          1,
+          13,
+          468
+        ]
+      ]
+    },
+    {
+      "threshold": 0.55,
+      "n": 2000,
+      "accuracy": 0.9635,
+      "balanced_accuracy": 0.9635,
+      "macro_f1": 0.9634557226100006,
+      "defect_escape_rate": 0.020666666666666667,
+      "false_reject_rate": 0.032,
+      "escapes": 31,
+      "false_rejects": 16,
+      "confusion_matrix": [
+        [
+          484,
+          1,
+          6,
+          9
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          13,
+          2,
+          476,
+          9
+        ],
+        [
+          18,
+          1,
+          13,
+          468
+        ]
+      ]
+    },
+    {
+      "threshold": 0.575,
+      "n": 2000,
+      "accuracy": 0.962,
+      "balanced_accuracy": 0.962,
+      "macro_f1": 0.9619602138360165,
+      "defect_escape_rate": 0.020666666666666667,
+      "false_reject_rate": 0.038,
+      "escapes": 31,
+      "false_rejects": 19,
+      "confusion_matrix": [
+        [
+          481,
+          1,
+          7,
+          11
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          13,
+          2,
+          476,
+          9
+        ],
+        [
+          18,
+          1,
+          13,
+          468
+        ]
+      ]
+    },
+    {
+      "threshold": 0.6,
+      "n": 2000,
+      "accuracy": 0.961,
+      "balanced_accuracy": 0.961,
+      "macro_f1": 0.9609580555169445,
+      "defect_escape_rate": 0.02,
+      "false_reject_rate": 0.042,
+      "escapes": 30,
+      "false_rejects": 21,
+      "confusion_matrix": [
+        [
+          479,
+          1,
+          8,
+          12
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          12,
+          2,
+          476,
+          10
+        ],
+        [
+          18,
+          1,
+          13,
+          468
+        ]
+      ]
+    },
+    {
+      "threshold": 0.625,
+      "n": 2000,
+      "accuracy": 0.961,
+      "balanced_accuracy": 0.9609999999999999,
+      "macro_f1": 0.9609559937960226,
+      "defect_escape_rate": 0.018,
+      "false_reject_rate": 0.044,
+      "escapes": 27,
+      "false_rejects": 22,
+      "confusion_matrix": [
+        [
+          478,
+          1,
+          8,
+          13
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          11,
+          2,
+          476,
+          11
+        ],
+        [
+          16,
+          1,
+          14,
+          469
+        ]
+      ]
+    },
+    {
+      "threshold": 0.65,
+      "n": 2000,
+      "accuracy": 0.9615,
+      "balanced_accuracy": 0.9614999999999999,
+      "macro_f1": 0.9614582968532259,
+      "defect_escape_rate": 0.017333333333333333,
+      "false_reject_rate": 0.044,
+      "escapes": 26,
+      "false_rejects": 22,
+      "confusion_matrix": [
+        [
+          478,
+          1,
+          8,
+          13
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          11,
+          2,
+          476,
+          11
+        ],
+        [
+          15,
+          1,
+          14,
+          470
+        ]
+      ]
+    },
+    {
+      "threshold": 0.675,
+      "n": 2000,
+      "accuracy": 0.961,
+      "balanced_accuracy": 0.961,
+      "macro_f1": 0.960958889929808,
+      "defect_escape_rate": 0.017333333333333333,
+      "false_reject_rate": 0.046,
+      "escapes": 26,
+      "false_rejects": 23,
+      "confusion_matrix": [
+        [
+          477,
+          1,
+          9,
+          13
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          11,
+          2,
+          476,
+          11
+        ],
+        [
+          15,
+          1,
+          14,
+          470
+        ]
+      ]
+    },
+    {
+      "threshold": 0.7,
+      "n": 2000,
+      "accuracy": 0.961,
+      "balanced_accuracy": 0.961,
+      "macro_f1": 0.9609586193302382,
+      "defect_escape_rate": 0.016666666666666666,
+      "false_reject_rate": 0.048,
+      "escapes": 25,
+      "false_rejects": 24,
+      "confusion_matrix": [
+        [
+          476,
+          1,
+          9,
+          14
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          10,
+          2,
+          477,
+          11
+        ],
+        [
+          15,
+          1,
+          14,
+          470
+        ]
+      ]
+    },
+    {
+      "threshold": 0.725,
+      "n": 2000,
+      "accuracy": 0.9605,
+      "balanced_accuracy": 0.9605,
+      "macro_f1": 0.9604584620672456,
+      "defect_escape_rate": 0.015333333333333332,
+      "false_reject_rate": 0.052,
+      "escapes": 23,
+      "false_rejects": 26,
+      "confusion_matrix": [
+        [
+          474,
+          1,
+          10,
+          15
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          9,
+          2,
+          478,
+          11
+        ],
+        [
+          14,
+          1,
+          15,
+          470
+        ]
+      ]
+    },
+    {
+      "threshold": 0.75,
+      "n": 2000,
+      "accuracy": 0.96,
+      "balanced_accuracy": 0.96,
+      "macro_f1": 0.9599584681094688,
+      "defect_escape_rate": 0.015333333333333332,
+      "false_reject_rate": 0.054,
+      "escapes": 23,
+      "false_rejects": 27,
+      "confusion_matrix": [
+        [
+          473,
+          1,
+          10,
+          16
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          9,
+          2,
+          478,
+          11
+        ],
+        [
+          14,
+          1,
+          15,
+          470
+        ]
+      ]
+    },
+    {
+      "threshold": 0.775,
+      "n": 2000,
+      "accuracy": 0.96,
+      "balanced_accuracy": 0.96,
+      "macro_f1": 0.9599576856625616,
+      "defect_escape_rate": 0.014666666666666666,
+      "false_reject_rate": 0.056,
+      "escapes": 22,
+      "false_rejects": 28,
+      "confusion_matrix": [
+        [
+          472,
+          1,
+          10,
+          17
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          8,
+          2,
+          479,
+          11
+        ],
+        [
+          14,
+          1,
+          15,
+          470
+        ]
+      ]
+    },
+    {
+      "threshold": 0.8,
+      "n": 2000,
+      "accuracy": 0.959,
+      "balanced_accuracy": 0.959,
+      "macro_f1": 0.9589557058857476,
+      "defect_escape_rate": 0.014666666666666666,
+      "false_reject_rate": 0.06,
+      "escapes": 22,
+      "false_rejects": 30,
+      "confusion_matrix": [
+        [
+          470,
+          1,
+          11,
+          18
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          8,
+          2,
+          479,
+          11
+        ],
+        [
+          14,
+          1,
+          15,
+          470
+        ]
+      ]
+    },
+    {
+      "threshold": 0.825,
+      "n": 2000,
+      "accuracy": 0.959,
+      "balanced_accuracy": 0.959,
+      "macro_f1": 0.9589458444388529,
+      "defect_escape_rate": 0.013333333333333334,
+      "false_reject_rate": 0.062,
+      "escapes": 20,
+      "false_rejects": 31,
+      "confusion_matrix": [
+        [
+          469,
+          1,
+          11,
+          19
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          7,
+          2,
+          480,
+          11
+        ],
+        [
+          13,
+          2,
+          15,
+          470
+        ]
+      ]
+    },
+    {
+      "threshold": 0.85,
+      "n": 2000,
+      "accuracy": 0.959,
+      "balanced_accuracy": 0.9590000000000001,
+      "macro_f1": 0.9589602791280238,
+      "defect_escape_rate": 0.011333333333333334,
+      "false_reject_rate": 0.064,
+      "escapes": 17,
+      "false_rejects": 32,
+      "confusion_matrix": [
+        [
+          468,
+          1,
+          11,
+          20
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          6,
+          2,
+          480,
+          12
+        ],
+        [
+          11,
+          2,
+          16,
+          471
+        ]
+      ]
+    },
+    {
+      "threshold": 0.875,
+      "n": 2000,
+      "accuracy": 0.959,
+      "balanced_accuracy": 0.959,
+      "macro_f1": 0.9589870658529135,
+      "defect_escape_rate": 0.008,
+      "false_reject_rate": 0.072,
+      "escapes": 12,
+      "false_rejects": 36,
+      "confusion_matrix": [
+        [
+          464,
+          1,
+          11,
+          24
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          481,
+          13
+        ],
+        [
+          8,
+          2,
+          16,
+          474
+        ]
+      ]
+    },
+    {
+      "threshold": 0.9,
+      "n": 2000,
+      "accuracy": 0.958,
+      "balanced_accuracy": 0.958,
+      "macro_f1": 0.9579990758218488,
+      "defect_escape_rate": 0.006666666666666667,
+      "false_reject_rate": 0.078,
+      "escapes": 10,
+      "false_rejects": 39,
+      "confusion_matrix": [
+        [
+          461,
+          1,
+          12,
+          26
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          481,
+          14
+        ],
+        [
+          7,
+          2,
+          16,
+          475
+        ]
+      ]
+    },
+    {
+      "threshold": 0.925,
+      "n": 2000,
+      "accuracy": 0.9565,
+      "balanced_accuracy": 0.9565,
+      "macro_f1": 0.9565031418527388,
+      "defect_escape_rate": 0.005333333333333333,
+      "false_reject_rate": 0.088,
+      "escapes": 8,
+      "false_rejects": 44,
+      "confusion_matrix": [
+        [
+          456,
+          1,
+          12,
+          31
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          482,
+          14
+        ],
+        [
+          6,
+          2,
+          16,
+          476
+        ]
+      ]
+    },
+    {
+      "threshold": 0.95,
+      "n": 2000,
+      "accuracy": 0.954,
+      "balanced_accuracy": 0.954,
+      "macro_f1": 0.9540078081718846,
+      "defect_escape_rate": 0.004,
+      "false_reject_rate": 0.1,
+      "escapes": 6,
+      "false_rejects": 50,
+      "confusion_matrix": [
+        [
+          450,
+          1,
+          13,
+          36
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          482,
+          15
+        ],
+        [
+          5,
+          2,
+          16,
+          477
+        ]
+      ]
+    },
+    {
+      "threshold": 0.975,
+      "n": 2000,
+      "accuracy": 0.95,
+      "balanced_accuracy": 0.95,
+      "macro_f1": 0.9499875775818247,
+      "defect_escape_rate": 0.0026666666666666666,
+      "false_reject_rate": 0.12,
+      "escapes": 4,
+      "false_rejects": 60,
+      "confusion_matrix": [
+        [
+          440,
+          1,
+          13,
+          46
+        ],
+        [
+          0,
+          499,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          482,
+          15
+        ],
+        [
+          3,
+          2,
+          16,
+          479
+        ]
+      ]
+    }
+  ],
+  "evaluation": {
+    "final_test": {
+      "argmax": {
+        "n": 1000,
+        "accuracy": 0.997,
+        "balanced_accuracy": 0.997,
+        "macro_f1": 0.996999995999984,
+        "defect_escape_rate": 0.0,
+        "false_reject_rate": 0.004,
+        "escapes": 0,
+        "false_rejects": 1,
+        "confusion_matrix": [
+          [
+            249,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            250,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            249,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            249
+          ]
+        ]
+      },
+      "quality_policy": {
+        "n": 1000,
+        "accuracy": 0.993,
+        "balanced_accuracy": 0.993,
+        "macro_f1": 0.992999555002549,
+        "defect_escape_rate": 0.0,
+        "false_reject_rate": 0.02,
+        "escapes": 0,
+        "false_rejects": 5,
+        "confusion_matrix": [
+          [
+            245,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            250,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            249,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            249
+          ]
+        ]
+      }
+    },
+    "final_shift": {
+      "argmax": {
+        "n": 1000,
+        "accuracy": 0.938,
+        "balanced_accuracy": 0.938,
+        "macro_f1": 0.9377457994523936,
+        "defect_escape_rate": 0.029333333333333333,
+        "false_reject_rate": 0.1,
+        "escapes": 22,
+        "false_rejects": 25,
+        "confusion_matrix": [
+          [
+            225,
+            0,
+            13,
+            12
+          ],
+          [
+            0,
+            250,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            241,
+            5
+          ],
+          [
+            18,
+            1,
+            9,
+            222
+          ]
+        ]
+      },
+      "quality_policy": {
+        "n": 1000,
+        "accuracy": 0.922,
+        "balanced_accuracy": 0.9219999999999999,
+        "macro_f1": 0.9209168902714336,
+        "defect_escape_rate": 0.009333333333333334,
+        "false_reject_rate": 0.212,
+        "escapes": 7,
+        "false_rejects": 53,
+        "confusion_matrix": [
+          [
+            197,
+            0,
+            20,
+            33
+          ],
+          [
+            0,
+            250,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            245,
+            5
+          ],
+          [
+            7,
+            1,
+            12,
+            230
+          ]
+        ]
+      }
+    }
+  },
+  "data_type": "synthetic",
+  "warning": "New split seeds; not a real industrial validation."
+}

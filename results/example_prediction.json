@@ -1,0 +1,12 @@
+{
+  "decision": "NG",
+  "predicted_label": "scratch",
+  "scores": {
+    "missing_hole": 3e-06,
+    "offset_hole": 1.1e-05,
+    "ok": 7e-06,
+    "scratch": 0.999979
+  },
+  "ok_threshold": 0.975,
+  "warning": "Synthetic-domain prototype; scores are not calibrated real-world probabilities."
+}

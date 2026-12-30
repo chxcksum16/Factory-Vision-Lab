@@ -1,0 +1,21 @@
+test_features_finite (test_factoryvision.DataTests.test_features_finite) ... ok
+test_reproducible_balanced (test_factoryvision.DataTests.test_reproducible_balanced) ... ok
+test_split_distinct (test_factoryvision.DataTests.test_split_distinct) ... ok
+test_unknown_label (test_factoryvision.DataTests.test_unknown_label) ... ok
+test_trained_model (test_factoryvision.IntegrationTests.test_trained_model) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/joblib/externals/loky/backend/context.py:131: UserWarning: Could not find the number of physical cores for the following reason:
+found 0 physical cores < 1
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/joblib/externals/loky/backend/context.py", line 255, in _count_physical_cores
+    raise ValueError(f"found {cpu_count_physical} physical cores < 1")
+ok
+test_blank_review (test_factoryvision.MetricTests.test_blank_review) ... ok
+test_escape_and_reject (test_factoryvision.MetricTests.test_escape_and_reject) ... ok
+test_policy (test_factoryvision.MetricTests.test_policy) ... ok
+test_policy_invalid (test_factoryvision.MetricTests.test_policy_invalid) ... ok
+test_wrong_size (test_factoryvision.MetricTests.test_wrong_size) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.447s
+
+OK
