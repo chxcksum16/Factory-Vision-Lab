@@ -3,7 +3,7 @@ import numpy as np
 from PIL import Image
 from pathlib import Path
 from factoryvision.data import dataset, render, LABELS
-from factoryvision.features import geometry_features,raw_features
+from factoryvision.features import geometry_features,raw_features,corrected_geometry_features
 from factoryvision.metrics import summarize,decide
 from factoryvision.predict import predict
 
@@ -16,9 +16,9 @@ class DataTests(unittest.TestCase):
         self.assertTrue(all((y==c).sum()==5 for c in LABELS))
     def test_split_distinct(self):
         sets=[]
-        for split in ("train","validation","test","shift"):
+        for split in ("train","validation","test","shift","train_augmented","validation_shift","final_test","final_shift","review_validation","review_validation_shift","review_test","review_shift"):
             a,_=dataset(split,5); sets.append({im.tobytes() for im in a})
-        for i in range(4):
+        for i in range(len(sets)):
             for j in range(i): self.assertFalse(sets[i]&sets[j])
     def test_unknown_label(self):
         with self.assertRaises(ValueError): render("bad",np.random.default_rng(1))
@@ -27,6 +27,8 @@ class DataTests(unittest.TestCase):
         self.assertEqual(geometry_features(a).shape,(12,21))
         self.assertEqual(raw_features(a).shape,(12,1024))
         self.assertTrue(np.isfinite(geometry_features(a)).all())
+        self.assertEqual(corrected_geometry_features(a).shape,(12,42))
+        self.assertTrue(np.isfinite(corrected_geometry_features(a)).all())
 
 class MetricTests(unittest.TestCase):
     def test_escape_and_reject(self):
@@ -54,11 +56,14 @@ class IntegrationTests(unittest.TestCase):
     @unittest.skipUnless(Path("results/model.joblib").exists(),"train first for integration test")
     def test_trained_model(self):
         import joblib
-        model=joblib.load("results/model.joblib")
-        for c in LABELS:
-            with Image.open(f"examples/{c}_1.png") as im:
-                r=predict(im,model)
-                self.assertIn(r["decision"],["OK","NG"])
-                self.assertAlmostEqual(sum(r["scores"].values()),1,places=5)
+        paths=["results/model.joblib"]
+        if Path("results/review_model.joblib").exists(): paths.append("results/review_model.joblib")
+        for path in paths:
+            model=joblib.load(path)
+            for c in LABELS:
+                with Image.open(f"examples/{c}_1.png") as im:
+                    r=predict(im,model)
+                    self.assertIn(r["decision"],["OK","NG"])
+                    self.assertAlmostEqual(sum(r["scores"].values()),1,places=5)
 
 if __name__=="__main__": unittest.main()

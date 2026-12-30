@@ -3,7 +3,7 @@ import argparse,json
 from pathlib import Path
 import joblib,numpy as np
 from PIL import Image,ImageOps
-from .features import raw_features,geometry_features
+from .features import raw_features,geometry_features,corrected_geometry_features
 from .metrics import decide
 
 def predict(image,artifact):
@@ -14,7 +14,7 @@ def predict(image,artifact):
     if np.percentile(a,95)-np.percentile(a,5)<15:
         return {"decision":"REVIEW","reason":"insufficient image contrast"}
     model=artifact["model"]
-    feat=geometry_features if artifact["feature_type"]=="geometry" else raw_features
+    feat={"geometry":geometry_features,"raw":raw_features,"corrected":corrected_geometry_features}[artifact["feature_type"]]
     proba=model.predict_proba(feat(a[None]))[0]
     label=str(decide(proba[None],model.classes_,artifact["threshold"])[0])
     return {"decision":"OK" if label=="ok" else "NG","predicted_label":label,

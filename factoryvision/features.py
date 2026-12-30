@@ -52,3 +52,24 @@ def geometry_one(image):
 
 def geometry_features(images):
     return np.stack([geometry_one(im) for im in images])
+
+def corrected_geometry_features(images):
+    """Remove an estimated background illumination plane before feature extraction.
+
+    A three-pixel border is expected to be background in this fixture. Robust
+    least squares limits the influence of image noise and part near the border.
+    """
+    y,x=np.indices((64,64))
+    design=np.stack([np.ones_like(x),x-31.5,y-31.5],axis=-1)
+    border=(x<3)|(x>60)|(y<3)|(y>60)
+    def corrected(im):
+        a=np.asarray(im,dtype=float)
+        X=design[border]; z=a[border]
+        params=np.linalg.lstsq(X,z,rcond=None)[0]
+        residual=z-X@params
+        keep=np.abs(residual-np.median(residual))<max(3,3*1.4826*np.median(np.abs(residual-np.median(residual))))
+        if keep.sum()>20: params=np.linalg.lstsq(X[keep],z[keep],rcond=None)[0]
+        plane=design@params
+        normalized=a-plane+params[0]
+        return np.concatenate([geometry_one(a),geometry_one(normalized)])
+    return np.stack([corrected(im) for im in images])

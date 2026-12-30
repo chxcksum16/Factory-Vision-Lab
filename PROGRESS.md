@@ -26,3 +26,16 @@ Deadline: 2026-12-31 06:00 Asia/Bangkok. No paid services, confidential data or 
 - Quantify the cost/reject trade-off, uncertainty intervals and production prevalence sensitivity.
 - Add an interactive or batch inference report after validating input handling.
 - Do not tune to previously reported test sets; reserve new seed(s) for any final evaluation.
+
+## Round 3 — paired comparison and illumination correction (01:43–01:45 ICT)
+- Observed high false-reject rate under shifted lighting. Estimated and removed a background illumination plane from a 3-pixel image border; combined the original and corrected geometry/texture features (42 features).
+- Trained two candidates with 4,800 generated images. Selected corrected features using 2,000 separate validation images and the same 10:1 illustrative cost. Selected threshold 0.85; validation escapes/rejects were 4/9 vs 0/52 for the original feature candidate (cost 49 vs 52).
+- Locked the candidate and evaluated two new paired test sets (1,000 per regime). Nominal accuracy 99.90% for both round 2 and round 3. Shifted accuracy improved **91.50% → 98.20%**, false reject 20.00% → 2.40% (50 → 6 out of 250 good samples), but defect escape increased 1.07% → 1.33% (8 → 10 out of 750 defects). The improvement is meaningful for the simulated tradeoff, not universally better. Keep both model recipes for comparison.
+- The reviewed model uses the locally generated review_model.joblib artifact; the prior model remains results/model.joblib. Updated inference to support both feature types. Expanded tests to check 12 seed sets and the corrected features.
+- Tested training, feature shapes, inference and report; final tests logged in results/test_log.txt. A fresh real camera dataset is still required.
+
+## Next actions
+- Add a three-way OK / NG / REVIEW policy, benchmark coverage and false accepts, and ensure low-contrast, off-fixture and invalid inputs go to REVIEW rather than misleading automatic decisions.
+- Analyze uncertainty and class/prevalence costs using independent validation; evaluate on fresh test seeds.
+- Add batch inference with CSV report and test mixed valid/invalid files.
+- Improve documentation with clear reproduction, profiles and review notes. Check deadline before each run and commit.

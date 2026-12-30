@@ -38,15 +38,27 @@ python -m pip install -r requirements.txt
 python -m factoryvision.train
 python -m factoryvision.improve
 python -m factoryvision.report
+python -m factoryvision.review
 python -m unittest discover -s tests -v
-python -m factoryvision.predict examples/scratch_1.png
+python -m factoryvision.predict examples/scratch_1.png --model results/review_model.joblib
 ```
 
 Train before predicting. Model artifacts are generated locally rather than downloading executable serialized models. The inference command accepts 64×64 inputs; arbitrary photos are intentionally out of scope. Load only trusted locally generated joblib files.
 
 ## Results
 
+### Latest paired experiment
+
+| Model | Nominal accuracy | Shifted accuracy | Shifted defect escape | Shifted false reject |
+|---|---:|---:|---:|---:|
+| Round 2 | 99.90% | 91.50% | 1.07% | 20.00% |
+| Round 3 (illumination correction) | 99.90% | 98.20% | 1.33% | 2.40% |
+
+Both models were evaluated on the same new synthetic holdouts (1,000 images per regime). The revised model trades a small increase in escapes for fewer false rejects. See [paired metrics](results/review_metrics.json); this is not a deployment recommendation.
+
 See [the evaluation report](results/REPORT.md) for measured results, [original baseline](results/baseline_metrics.json), [final metrics](results/metrics.json) and [development log](PROGRESS.md).
+
+Round 2 confusion matrices:
 
 ![Confusion matrices](results/confusion_matrices.png)
 
