@@ -28,6 +28,8 @@ flowchart LR
 
 ## Reproduce locally
 
+For a clean run, artifact provenance, and review checklist, see [REPRODUCE.md](REPRODUCE.md).
+
 Python 3.11+ recommended; pinned package versions are listed in requirements.txt.
 
 ```bash

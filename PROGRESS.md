@@ -85,3 +85,9 @@ Deadline: 2026-12-31 06:00 Asia/Bangkok. No paid services, confidential data or 
 - Compute environment disconnected during the next HTML generator/test pass. Dashboard files and updated tests have not yet been uploaded; recover workspace and verify completed results before publication.
 - Independently refreshed the profile README with verified 8,000-image audit, batch/provenance features, 30-test milestone, links, and explicit synthetic-domain/AI-assisted scope. No private repository was exposed.
 - Next: recover workspace, run generator tests and DOM harness again, verify deterministic dashboard, publish with real-browser test limitation clearly documented.
+
+## Round 8b — published-artifact audit during offline compute (approx. 02:10–02:13 ICT)
+- The compute environment was still offline after a reconnect attempt; no new local or real-browser dashboard test could be completed. Did not restart existing jobs or publish unverified dashboard files.
+- Independently retrieved the published GitHub artifacts and executed 68 arithmetic/metadata assertions across baseline, improved, paired, selective, audit and capacity results, the batch CSV/summary and policy fingerprints. All 68 passed; also verified all 15 relative README file targets resolved. These are remote artifact checks, not new Python training tests.
+- Added results/INTEGRITY.md with recorded snapshot file blob IDs and result checks, and REPRODUCE.md with a clean-checkout sequence, model provenance, checkpoint caution and reviewer checklist. No change to default model or policy.
+- Next: reconnect the compute environment and recover/test the already built dashboard. No claim of real-browser rendering yet.
