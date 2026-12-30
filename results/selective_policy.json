@@ -1,0 +1,6 @@
+{
+  "accept": 0.99,
+  "reject": 0.5,
+  "fixture_gate": true,
+  "feature_type": "corrected"
+}

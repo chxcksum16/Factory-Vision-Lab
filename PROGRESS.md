@@ -39,3 +39,11 @@ Deadline: 2026-12-31 06:00 Asia/Bangkok. No paid services, confidential data or 
 - Analyze uncertainty and class/prevalence costs using independent validation; evaluate on fresh test seeds.
 - Add batch inference with CSV report and test mixed valid/invalid files.
 - Improve documentation with clear reproduction, profiles and review notes. Check deadline before each run and commit.
+
+## Round 4 — selective quality policy (01:47–01:49 ICT)
+- Added a three-way OK / NG / REVIEW policy, shape/contrast fixture checks, and optional inference JSON policy. REVIEW is an abstention requiring human follow-up, not an automatically correct prediction.
+- Used 2,000 fresh validation images to select thresholds, with illustrative costs 10 (escape), 1 (false reject), 0.5 (review) and a minimum 90% automatic coverage constraint. Chosen accept=0.99, reject=0.50, with 97.65% validation coverage.
+- On fresh paired nominal images (1,000): coverage 99.5%, selective accuracy 99.90%, escaped defects 1 → 0, false rejects 2 → 1, 5 reviews. On shifted images (1,000): coverage 95.8%, selective accuracy 99.58%, escaped defects 3 → 1, false rejects 9 → 3, 42 reviews. Accuracy is conditional on coverage; comparisons must include the review workload.
+- Tested 200 intentionally invalid procedural inputs (blank, noise, rectangles, cropped and multiple parts); all 200 flagged by the fixture gate. This limited challenge is not evidence of arbitrary-photo/OOD reliability.
+- Expanded split disjointness and metric/decision tests. All 15 automated tests passed after generating the model and policy. Tested CLI inference separately.
+- Next: make a batch inspection CSV tool with safe error handling; distinguish missing files, invalid dimensions, unreadable images and human-review workload. Add model/policy provenance verification and document confidence limits.

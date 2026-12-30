@@ -2,7 +2,7 @@ import unittest
 import numpy as np
 from PIL import Image
 from pathlib import Path
-from factoryvision.data import dataset, render, LABELS
+from factoryvision.data import dataset, render, LABELS, SPLIT_SEEDS
 from factoryvision.features import geometry_features,raw_features,corrected_geometry_features
 from factoryvision.metrics import summarize,decide
 from factoryvision.predict import predict
@@ -16,7 +16,7 @@ class DataTests(unittest.TestCase):
         self.assertTrue(all((y==c).sum()==5 for c in LABELS))
     def test_split_distinct(self):
         sets=[]
-        for split in ("train","validation","test","shift","train_augmented","validation_shift","final_test","final_shift","review_validation","review_validation_shift","review_test","review_shift"):
+        for split in SPLIT_SEEDS:
             a,_=dataset(split,5); sets.append({im.tobytes() for im in a})
         for i in range(len(sets)):
             for j in range(i): self.assertFalse(sets[i]&sets[j])

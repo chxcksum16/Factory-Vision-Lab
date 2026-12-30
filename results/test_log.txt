@@ -8,8 +8,13 @@ test_escape_and_reject (test_factoryvision.MetricTests.test_escape_and_reject) .
 test_policy (test_factoryvision.MetricTests.test_policy) ... ok
 test_policy_invalid (test_factoryvision.MetricTests.test_policy_invalid) ... ok
 test_wrong_size (test_factoryvision.MetricTests.test_wrong_size) ... ok
+test_abstentions_not_correct (test_policy.PolicyTests.test_abstentions_not_correct) ... ok
+test_blank_and_cropped (test_policy.PolicyTests.test_blank_and_cropped) ... ok
+test_boundaries_and_bad_mask (test_policy.PolicyTests.test_boundaries_and_bad_mask) ... ok
+test_inference (test_policy.PolicyTests.test_inference) ... ok
+test_three_way (test_policy.PolicyTests.test_three_way) ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 0.720s
+Ran 15 tests in 0.997s
 
 OK

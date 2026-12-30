@@ -2,7 +2,7 @@
 
 **Engineering portfolio project · Applied machine learning · Visual quality inspection**
 
-A reproducible CPU-only prototype that classifies synthetic grayscale images of a fictional washer component into four categories and converts model scores into an OK/NG quality decision. It illustrates the workflow behind camera-based production inspection without using confidential factory images or data.
+A reproducible CPU-only prototype that classifies synthetic grayscale images of a fictional washer component into four categories and converts model scores into an OK/NG quality decision or a human REVIEW request. It illustrates the workflow behind camera-based production inspection without using confidential factory images or data.
 
 > Research and education only. This model is not qualified for real production, safety-critical inspection or automatic machine control.
 
@@ -39,15 +39,27 @@ python -m factoryvision.train
 python -m factoryvision.improve
 python -m factoryvision.report
 python -m factoryvision.review
+python -m factoryvision.selective
 python -m unittest discover -s tests -v
-python -m factoryvision.predict examples/scratch_1.png --model results/review_model.joblib
+python -m factoryvision.predict examples/scratch_1.png --model results/review_model.joblib --policy results/selective_policy.json
 ```
 
 Train before predicting. Model artifacts are generated locally rather than downloading executable serialized models. The inference command accepts 64×64 inputs; arbitrary photos are intentionally out of scope. Load only trusted locally generated joblib files.
 
 ## Results
 
-### Latest paired experiment
+### Selective inspection (Round 4)
+
+A validation-selected policy can abstain on uncertain or off-fixture inputs rather than forcing a binary decision. On fresh paired synthetic holdouts:
+
+| Domain | Automatic coverage | Accuracy among automatic decisions | Escapes (before → after) | False rejects (before → after) |
+|---|---:|---:|---:|---:|
+| Nominal | 99.50% | 99.90% | 1 → 0 | 2 → 1 |
+| Shifted | 95.80% | 99.58% | 3 → 1 | 9 → 3 |
+
+The remaining 5 nominal and 42 shifted images require human review; abstentions are not counted as correct. All 200 deliberately invalid synthetic examples in a five-category challenge were flagged for review. This does not establish reliable arbitrary-photo detection. See [selective metrics](results/selective_metrics.json).
+
+### Prior paired experiment
 
 | Model | Nominal accuracy | Shifted accuracy | Shifted defect escape | Shifted false reject |
 |---|---:|---:|---:|---:|
