@@ -71,3 +71,10 @@ Deadline: 2026-12-31 06:00 Asia/Bangkok. No paid services, confidential data or 
 - Hypothetical 1% defect prevalence with held-fixed shifted conditional rates: 0.40 escapes, 207.90 false rejects, 1,070.30 reviews per 10,000 parts; illustrative expected counts, not a production forecast. Rare-defect workload remains important.
 - All 25 automated tests passed after recovery. Verified both completed checkpoints, SHA256 identity of regenerated audit JSON/report on resume, class counts and scenario conservation.
 - Next: capacity-aware threshold strategy using new validation-only seeds and fresh paired test; explicit rare-prevalence assumptions and review limit.
+
+## Round 7 — review-capacity experiment (02:00–02:03 ICT)
+- Frozen model and fixture gate. On 4,000 new validation images across nominal/shifted regimes, evaluated 112 accept/reject pairs at hypothetical 1% NG prevalence with projected review <=5%, conditional defect escape <=1%, and illustrative 1000:1:0.5 escape/reject/review penalty. These were agent-selected experimental assumptions, not actual operational requirements.
+- 65/112 pairs feasible in both validation regimes; selected accept=0.85, reject=0.10, maximum projected review 3.185%, max conditional escape 0.667%.
+- Locked thresholds and compared with the prior selective policy on independent 4,000 paired test images. Shifted projected review fell 13.88% -> 5.17%, and false rejects 13 -> 4 among 500 good parts, but escapes rose 5 -> 13 among 1,500 defects (0.33% -> 0.87%). Nominal escapes stayed at zero observed; the policy passed the conditional escape cap but **missed the shifted review cap**.
+- Explicitly do not promote this policy to default. The prior selective_policy.json remains unchanged; capacity_policy.json is a separate experiment. Added holdout target checks and tests, compact candidate metadata, and deterministic replay verification.
+- Next: build a user-friendly read-only visual inspection demonstration from measured, generated results. Avoid chasing the observed holdout to tune thresholds; any real capacity target requires human agreement and representative camera data.

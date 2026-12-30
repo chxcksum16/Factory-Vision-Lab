@@ -1,0 +1,1053 @@
+{
+  "prevalence": 0.01,
+  "review_cap": 0.05,
+  "conditional_escape_cap": 0.01,
+  "weights": {
+    "escape": 1000,
+    "false_reject": 1,
+    "review": 0.5
+  },
+  "model_sha256": "4e141c4c6dbc04b91912099c5d5181ce29902a4a92d5d9f1f283ee3f10ff33b9",
+  "per_class": 500,
+  "selected": {
+    "accept": 0.85,
+    "reject": 0.1,
+    "validation": {
+      "capacity_validation": {
+        "summary": {
+          "n": 2000,
+          "coverage": 0.998,
+          "review_rate": 0.002,
+          "selective_accuracy": 0.999498997995992,
+          "defect_escape_rate": 0.0,
+          "false_reject_rate": 0.0,
+          "escapes": 0,
+          "false_rejects": 0,
+          "reviews": 4,
+          "good_reviews": 2,
+          "defect_reviews": 2
+        },
+        "projected_review_rate": 0.003973333333333333,
+        "projected_escapes_per_10000": 0.0,
+        "projected_false_rejects_per_10000": 0.0,
+        "illustrative_cost_per_10000": 19.866666666666664
+      },
+      "capacity_validation_shift": {
+        "summary": {
+          "n": 2000,
+          "coverage": 0.979,
+          "review_rate": 0.021,
+          "selective_accuracy": 0.9902962206332993,
+          "defect_escape_rate": 0.006666666666666667,
+          "false_reject_rate": 0.002,
+          "escapes": 10,
+          "false_rejects": 1,
+          "reviews": 42,
+          "good_reviews": 16,
+          "defect_reviews": 26
+        },
+        "projected_review_rate": 0.03185333333333333,
+        "projected_escapes_per_10000": 0.6666666666666667,
+        "projected_false_rejects_per_10000": 19.8,
+        "illustrative_cost_per_10000": 845.7333333333333
+      }
+    },
+    "max_review": 0.03185333333333333,
+    "max_escape": 0.006666666666666667,
+    "max_cost": 845.7333333333333,
+    "feasible": true
+  },
+  "feasible_candidates": 65,
+  "candidate_count": 112,
+  "validation_candidates": [
+    {
+      "accept": 0.65,
+      "reject": 0.05,
+      "max_review": 0.02397333333333333,
+      "max_escape": 0.01,
+      "max_cost": 1139.6666666666665,
+      "feasible": true
+    },
+    {
+      "accept": 0.65,
+      "reject": 0.1,
+      "max_review": 0.023899999999999998,
+      "max_escape": 0.01,
+      "max_cost": 1139.3,
+      "feasible": true
+    },
+    {
+      "accept": 0.65,
+      "reject": 0.2,
+      "max_review": 0.01990666666666667,
+      "max_escape": 0.01,
+      "max_cost": 1158.9333333333334,
+      "feasible": true
+    },
+    {
+      "accept": 0.65,
+      "reject": 0.3,
+      "max_review": 0.015913333333333335,
+      "max_escape": 0.01,
+      "max_cost": 1178.5666666666668,
+      "feasible": true
+    },
+    {
+      "accept": 0.65,
+      "reject": 0.4,
+      "max_review": 0.013919999999999998,
+      "max_escape": 0.01,
+      "max_cost": 1188.4,
+      "feasible": true
+    },
+    {
+      "accept": 0.65,
+      "reject": 0.5,
+      "max_review": 0.009946666666666668,
+      "max_escape": 0.01,
+      "max_cost": 1208.1333333333332,
+      "feasible": true
+    },
+    {
+      "accept": 0.65,
+      "reject": 0.6,
+      "max_review": 0.004,
+      "max_escape": 0.01,
+      "max_cost": 1237.8,
+      "feasible": true
+    },
+    {
+      "accept": 0.7,
+      "reject": 0.05,
+      "max_review": 0.025966666666666666,
+      "max_escape": 0.008666666666666666,
+      "max_cost": 1016.3,
+      "feasible": true
+    },
+    {
+      "accept": 0.7,
+      "reject": 0.1,
+      "max_review": 0.02589333333333333,
+      "max_escape": 0.008666666666666666,
+      "max_cost": 1015.9333333333333,
+      "feasible": true
+    },
+    {
+      "accept": 0.7,
+      "reject": 0.2,
+      "max_review": 0.0219,
+      "max_escape": 0.008666666666666666,
+      "max_cost": 1035.5666666666666,
+      "feasible": true
+    },
+    {
+      "accept": 0.7,
+      "reject": 0.3,
+      "max_review": 0.017906666666666664,
+      "max_escape": 0.008666666666666666,
+      "max_cost": 1055.2,
+      "feasible": true
+    },
+    {
+      "accept": 0.7,
+      "reject": 0.4,
+      "max_review": 0.015913333333333335,
+      "max_escape": 0.008666666666666666,
+      "max_cost": 1065.0333333333333,
+      "feasible": true
+    },
+    {
+      "accept": 0.7,
+      "reject": 0.5,
+      "max_review": 0.011939999999999997,
+      "max_escape": 0.008666666666666666,
+      "max_cost": 1084.7666666666667,
+      "feasible": true
+    },
+    {
+      "accept": 0.7,
+      "reject": 0.6,
+      "max_review": 0.005993333333333332,
+      "max_escape": 0.008666666666666666,
+      "max_cost": 1114.4333333333332,
+      "feasible": true
+    },
+    {
+      "accept": 0.75,
+      "reject": 0.05,
+      "max_review": 0.02598,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 883.0333333333333,
+      "feasible": true
+    },
+    {
+      "accept": 0.75,
+      "reject": 0.1,
+      "max_review": 0.025906666666666665,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 882.6666666666666,
+      "feasible": true
+    },
+    {
+      "accept": 0.75,
+      "reject": 0.2,
+      "max_review": 0.021913333333333333,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 902.3000000000001,
+      "feasible": true
+    },
+    {
+      "accept": 0.75,
+      "reject": 0.3,
+      "max_review": 0.01792,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 921.9333333333334,
+      "feasible": true
+    },
+    {
+      "accept": 0.75,
+      "reject": 0.4,
+      "max_review": 0.015926666666666665,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 931.7666666666668,
+      "feasible": true
+    },
+    {
+      "accept": 0.75,
+      "reject": 0.5,
+      "max_review": 0.011953333333333331,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 951.5,
+      "feasible": true
+    },
+    {
+      "accept": 0.75,
+      "reject": 0.6,
+      "max_review": 0.006006666666666665,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 981.1666666666666,
+      "feasible": true
+    },
+    {
+      "accept": 0.75,
+      "reject": 0.7,
+      "max_review": 0.004,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 990.9333333333334,
+      "feasible": true
+    },
+    {
+      "accept": 0.8,
+      "reject": 0.05,
+      "max_review": 0.03192,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 912.7333333333333,
+      "feasible": true
+    },
+    {
+      "accept": 0.8,
+      "reject": 0.1,
+      "max_review": 0.03184666666666667,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 912.3666666666666,
+      "feasible": true
+    },
+    {
+      "accept": 0.8,
+      "reject": 0.2,
+      "max_review": 0.02785333333333333,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 932.0,
+      "feasible": true
+    },
+    {
+      "accept": 0.8,
+      "reject": 0.3,
+      "max_review": 0.023859999999999996,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 951.6333333333333,
+      "feasible": true
+    },
+    {
+      "accept": 0.8,
+      "reject": 0.4,
+      "max_review": 0.021866666666666666,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 961.4666666666667,
+      "feasible": true
+    },
+    {
+      "accept": 0.8,
+      "reject": 0.5,
+      "max_review": 0.017893333333333334,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 981.2,
+      "feasible": true
+    },
+    {
+      "accept": 0.8,
+      "reject": 0.6,
+      "max_review": 0.011946666666666664,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 1010.8666666666666,
+      "feasible": true
+    },
+    {
+      "accept": 0.8,
+      "reject": 0.7,
+      "max_review": 0.009940000000000001,
+      "max_escape": 0.007333333333333333,
+      "max_cost": 1020.6333333333334,
+      "feasible": true
+    },
+    {
+      "accept": 0.85,
+      "reject": 0.05,
+      "max_review": 0.031926666666666666,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 846.0999999999999,
+      "feasible": true
+    },
+    {
+      "accept": 0.85,
+      "reject": 0.1,
+      "max_review": 0.03185333333333333,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 845.7333333333333,
+      "feasible": true
+    },
+    {
+      "accept": 0.85,
+      "reject": 0.2,
+      "max_review": 0.02786,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 865.3666666666667,
+      "feasible": true
+    },
+    {
+      "accept": 0.85,
+      "reject": 0.3,
+      "max_review": 0.023866666666666665,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 885.0000000000001,
+      "feasible": true
+    },
+    {
+      "accept": 0.85,
+      "reject": 0.4,
+      "max_review": 0.021873333333333335,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 894.8333333333333,
+      "feasible": true
+    },
+    {
+      "accept": 0.85,
+      "reject": 0.5,
+      "max_review": 0.0179,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 914.5666666666667,
+      "feasible": true
+    },
+    {
+      "accept": 0.85,
+      "reject": 0.6,
+      "max_review": 0.011953333333333331,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 944.2333333333333,
+      "feasible": true
+    },
+    {
+      "accept": 0.85,
+      "reject": 0.7,
+      "max_review": 0.009946666666666668,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 954.0,
+      "feasible": true
+    },
+    {
+      "accept": 0.85,
+      "reject": 0.8,
+      "max_review": 0.003993333333333333,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 983.6333333333332,
+      "feasible": true
+    },
+    {
+      "accept": 0.9,
+      "reject": 0.05,
+      "max_review": 0.03984666666666667,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 885.6999999999999,
+      "feasible": true
+    },
+    {
+      "accept": 0.9,
+      "reject": 0.1,
+      "max_review": 0.039773333333333334,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 885.3333333333333,
+      "feasible": true
+    },
+    {
+      "accept": 0.9,
+      "reject": 0.2,
+      "max_review": 0.03578,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 904.9666666666667,
+      "feasible": true
+    },
+    {
+      "accept": 0.9,
+      "reject": 0.3,
+      "max_review": 0.031786666666666664,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 924.6,
+      "feasible": true
+    },
+    {
+      "accept": 0.9,
+      "reject": 0.4,
+      "max_review": 0.029793333333333335,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 934.4333333333334,
+      "feasible": true
+    },
+    {
+      "accept": 0.9,
+      "reject": 0.5,
+      "max_review": 0.02582,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 954.1666666666667,
+      "feasible": true
+    },
+    {
+      "accept": 0.9,
+      "reject": 0.6,
+      "max_review": 0.019873333333333337,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 983.8333333333333,
+      "feasible": true
+    },
+    {
+      "accept": 0.9,
+      "reject": 0.7,
+      "max_review": 0.017866666666666666,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 993.6,
+      "feasible": true
+    },
+    {
+      "accept": 0.9,
+      "reject": 0.8,
+      "max_review": 0.011913333333333331,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 1023.2333333333332,
+      "feasible": true
+    },
+    {
+      "accept": 0.925,
+      "reject": 0.05,
+      "max_review": 0.04578666666666666,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 915.4,
+      "feasible": true
+    },
+    {
+      "accept": 0.925,
+      "reject": 0.1,
+      "max_review": 0.04571333333333333,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 915.0333333333333,
+      "feasible": true
+    },
+    {
+      "accept": 0.925,
+      "reject": 0.2,
+      "max_review": 0.04172,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 934.6666666666667,
+      "feasible": true
+    },
+    {
+      "accept": 0.925,
+      "reject": 0.3,
+      "max_review": 0.037726666666666665,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 954.3,
+      "feasible": true
+    },
+    {
+      "accept": 0.925,
+      "reject": 0.4,
+      "max_review": 0.03573333333333333,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 964.1333333333333,
+      "feasible": true
+    },
+    {
+      "accept": 0.925,
+      "reject": 0.5,
+      "max_review": 0.03176,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 983.8666666666668,
+      "feasible": true
+    },
+    {
+      "accept": 0.925,
+      "reject": 0.6,
+      "max_review": 0.025813333333333334,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 1013.5333333333332,
+      "feasible": true
+    },
+    {
+      "accept": 0.925,
+      "reject": 0.7,
+      "max_review": 0.023806666666666663,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 1023.3000000000001,
+      "feasible": true
+    },
+    {
+      "accept": 0.925,
+      "reject": 0.8,
+      "max_review": 0.017853333333333332,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 1052.9333333333332,
+      "feasible": true
+    },
+    {
+      "accept": 0.925,
+      "reject": 0.9,
+      "max_review": 0.009926666666666667,
+      "max_escape": 0.006666666666666667,
+      "max_cost": 1092.5,
+      "feasible": true
+    },
+    {
+      "accept": 0.95,
+      "reject": 0.05,
+      "max_review": 0.06164000000000001,
+      "max_escape": 0.005333333333333333,
+      "max_cost": 861.3333333333334,
+      "feasible": false
+    },
+    {
+      "accept": 0.95,
+      "reject": 0.1,
+      "max_review": 0.06156666666666667,
+      "max_escape": 0.005333333333333333,
+      "max_cost": 860.9666666666667,
+      "feasible": false
+    },
+    {
+      "accept": 0.95,
+      "reject": 0.2,
+      "max_review": 0.05757333333333333,
+      "max_escape": 0.005333333333333333,
+      "max_cost": 880.6,
+      "feasible": false
+    },
+    {
+      "accept": 0.95,
+      "reject": 0.3,
+      "max_review": 0.05358,
+      "max_escape": 0.005333333333333333,
+      "max_cost": 900.2333333333335,
+      "feasible": false
+    },
+    {
+      "accept": 0.95,
+      "reject": 0.4,
+      "max_review": 0.05158666666666666,
+      "max_escape": 0.005333333333333333,
+      "max_cost": 910.0666666666666,
+      "feasible": false
+    },
+    {
+      "accept": 0.95,
+      "reject": 0.5,
+      "max_review": 0.04761333333333333,
+      "max_escape": 0.005333333333333333,
+      "max_cost": 929.8000000000001,
+      "feasible": true
+    },
+    {
+      "accept": 0.95,
+      "reject": 0.6,
+      "max_review": 0.041666666666666664,
+      "max_escape": 0.005333333333333333,
+      "max_cost": 959.4666666666665,
+      "feasible": true
+    },
+    {
+      "accept": 0.95,
+      "reject": 0.7,
+      "max_review": 0.03966,
+      "max_escape": 0.005333333333333333,
+      "max_cost": 969.2333333333333,
+      "feasible": true
+    },
+    {
+      "accept": 0.95,
+      "reject": 0.8,
+      "max_review": 0.03370666666666666,
+      "max_escape": 0.005333333333333333,
+      "max_cost": 998.8666666666666,
+      "feasible": true
+    },
+    {
+      "accept": 0.95,
+      "reject": 0.9,
+      "max_review": 0.025779999999999997,
+      "max_escape": 0.005333333333333333,
+      "max_cost": 1038.4333333333334,
+      "feasible": true
+    },
+    {
+      "accept": 0.975,
+      "reject": 0.05,
+      "max_review": 0.08144666666666665,
+      "max_escape": 0.004666666666666667,
+      "max_cost": 893.7,
+      "feasible": false
+    },
+    {
+      "accept": 0.975,
+      "reject": 0.1,
+      "max_review": 0.08137333333333333,
+      "max_escape": 0.004666666666666667,
+      "max_cost": 893.3333333333334,
+      "feasible": false
+    },
+    {
+      "accept": 0.975,
+      "reject": 0.2,
+      "max_review": 0.07737999999999999,
+      "max_escape": 0.004666666666666667,
+      "max_cost": 912.9666666666667,
+      "feasible": false
+    },
+    {
+      "accept": 0.975,
+      "reject": 0.3,
+      "max_review": 0.07338666666666667,
+      "max_escape": 0.004666666666666667,
+      "max_cost": 932.6000000000001,
+      "feasible": false
+    },
+    {
+      "accept": 0.975,
+      "reject": 0.4,
+      "max_review": 0.07139333333333334,
+      "max_escape": 0.004666666666666667,
+      "max_cost": 942.4333333333335,
+      "feasible": false
+    },
+    {
+      "accept": 0.975,
+      "reject": 0.5,
+      "max_review": 0.06742,
+      "max_escape": 0.004666666666666667,
+      "max_cost": 962.1666666666667,
+      "feasible": false
+    },
+    {
+      "accept": 0.975,
+      "reject": 0.6,
+      "max_review": 0.06147333333333334,
+      "max_escape": 0.004666666666666667,
+      "max_cost": 991.8333333333335,
+      "feasible": false
+    },
+    {
+      "accept": 0.975,
+      "reject": 0.7,
+      "max_review": 0.05946666666666667,
+      "max_escape": 0.004666666666666667,
+      "max_cost": 1001.6,
+      "feasible": false
+    },
+    {
+      "accept": 0.975,
+      "reject": 0.8,
+      "max_review": 0.053513333333333336,
+      "max_escape": 0.004666666666666667,
+      "max_cost": 1031.2333333333333,
+      "feasible": false
+    },
+    {
+      "accept": 0.975,
+      "reject": 0.9,
+      "max_review": 0.045586666666666664,
+      "max_escape": 0.004666666666666667,
+      "max_cost": 1070.8000000000002,
+      "feasible": true
+    },
+    {
+      "accept": 0.975,
+      "reject": 0.95,
+      "max_review": 0.02379333333333333,
+      "max_escape": 0.004666666666666667,
+      "max_cost": 1179.6333333333334,
+      "feasible": true
+    },
+    {
+      "accept": 0.99,
+      "reject": 0.05,
+      "max_review": 0.1289733333333333,
+      "max_escape": 0.004,
+      "max_cost": 1064.6666666666665,
+      "feasible": false
+    },
+    {
+      "accept": 0.99,
+      "reject": 0.1,
+      "max_review": 0.1289,
+      "max_escape": 0.004,
+      "max_cost": 1064.3,
+      "feasible": false
+    },
+    {
+      "accept": 0.99,
+      "reject": 0.2,
+      "max_review": 0.12490666666666665,
+      "max_escape": 0.004,
+      "max_cost": 1083.9333333333332,
+      "feasible": false
+    },
+    {
+      "accept": 0.99,
+      "reject": 0.3,
+      "max_review": 0.12091333333333333,
+      "max_escape": 0.004,
+      "max_cost": 1103.5666666666666,
+      "feasible": false
+    },
+    {
+      "accept": 0.99,
+      "reject": 0.4,
+      "max_review": 0.11892,
+      "max_escape": 0.004,
+      "max_cost": 1113.3999999999999,
+      "feasible": false
+    },
+    {
+      "accept": 0.99,
+      "reject": 0.5,
+      "max_review": 0.11494666666666667,
+      "max_escape": 0.004,
+      "max_cost": 1133.1333333333334,
+      "feasible": false
+    },
+    {
+      "accept": 0.99,
+      "reject": 0.6,
+      "max_review": 0.10900000000000001,
+      "max_escape": 0.004,
+      "max_cost": 1162.8000000000002,
+      "feasible": false
+    },
+    {
+      "accept": 0.99,
+      "reject": 0.7,
+      "max_review": 0.10699333333333333,
+      "max_escape": 0.004,
+      "max_cost": 1172.5666666666666,
+      "feasible": false
+    },
+    {
+      "accept": 0.99,
+      "reject": 0.8,
+      "max_review": 0.10104,
+      "max_escape": 0.004,
+      "max_cost": 1202.2,
+      "feasible": false
+    },
+    {
+      "accept": 0.99,
+      "reject": 0.9,
+      "max_review": 0.09311333333333334,
+      "max_escape": 0.004,
+      "max_cost": 1241.7666666666667,
+      "feasible": false
+    },
+    {
+      "accept": 0.99,
+      "reject": 0.95,
+      "max_review": 0.07132,
+      "max_escape": 0.004,
+      "max_cost": 1350.6,
+      "feasible": false
+    },
+    {
+      "accept": 0.995,
+      "reject": 0.05,
+      "max_review": 0.17254666666666665,
+      "max_escape": 0.0026666666666666666,
+      "max_cost": 1149.2,
+      "feasible": false
+    },
+    {
+      "accept": 0.995,
+      "reject": 0.1,
+      "max_review": 0.17247333333333334,
+      "max_escape": 0.0026666666666666666,
+      "max_cost": 1148.8333333333335,
+      "feasible": false
+    },
+    {
+      "accept": 0.995,
+      "reject": 0.2,
+      "max_review": 0.16848000000000002,
+      "max_escape": 0.0026666666666666666,
+      "max_cost": 1168.466666666667,
+      "feasible": false
+    },
+    {
+      "accept": 0.995,
+      "reject": 0.3,
+      "max_review": 0.16448666666666667,
+      "max_escape": 0.0026666666666666666,
+      "max_cost": 1188.1,
+      "feasible": false
+    },
+    {
+      "accept": 0.995,
+      "reject": 0.4,
+      "max_review": 0.16249333333333332,
+      "max_escape": 0.0026666666666666666,
+      "max_cost": 1197.9333333333334,
+      "feasible": false
+    },
+    {
+      "accept": 0.995,
+      "reject": 0.5,
+      "max_review": 0.15852000000000002,
+      "max_escape": 0.0026666666666666666,
+      "max_cost": 1217.6666666666667,
+      "feasible": false
+    },
+    {
+      "accept": 0.995,
+      "reject": 0.6,
+      "max_review": 0.15257333333333334,
+      "max_escape": 0.0026666666666666666,
+      "max_cost": 1247.3333333333333,
+      "feasible": false
+    },
+    {
+      "accept": 0.995,
+      "reject": 0.7,
+      "max_review": 0.15056666666666668,
+      "max_escape": 0.0026666666666666666,
+      "max_cost": 1257.1,
+      "feasible": false
+    },
+    {
+      "accept": 0.995,
+      "reject": 0.8,
+      "max_review": 0.14461333333333334,
+      "max_escape": 0.0026666666666666666,
+      "max_cost": 1286.7333333333333,
+      "feasible": false
+    },
+    {
+      "accept": 0.995,
+      "reject": 0.9,
+      "max_review": 0.13668666666666665,
+      "max_escape": 0.0026666666666666666,
+      "max_cost": 1326.2999999999997,
+      "feasible": false
+    },
+    {
+      "accept": 0.995,
+      "reject": 0.95,
+      "max_review": 0.11489333333333333,
+      "max_escape": 0.0026666666666666666,
+      "max_cost": 1435.1333333333332,
+      "feasible": false
+    },
+    {
+      "accept": 0.999,
+      "reject": 0.05,
+      "max_review": 0.3072133333333333,
+      "max_escape": 0.0,
+      "max_cost": 1555.8666666666666,
+      "feasible": false
+    },
+    {
+      "accept": 0.999,
+      "reject": 0.1,
+      "max_review": 0.30713999999999997,
+      "max_escape": 0.0,
+      "max_cost": 1555.5,
+      "feasible": false
+    },
+    {
+      "accept": 0.999,
+      "reject": 0.2,
+      "max_review": 0.3031466666666667,
+      "max_escape": 0.0,
+      "max_cost": 1575.1333333333334,
+      "feasible": false
+    },
+    {
+      "accept": 0.999,
+      "reject": 0.3,
+      "max_review": 0.2991533333333334,
+      "max_escape": 0.0,
+      "max_cost": 1594.7666666666669,
+      "feasible": false
+    },
+    {
+      "accept": 0.999,
+      "reject": 0.4,
+      "max_review": 0.29716,
+      "max_escape": 0.0,
+      "max_cost": 1604.6,
+      "feasible": false
+    },
+    {
+      "accept": 0.999,
+      "reject": 0.5,
+      "max_review": 0.2931866666666667,
+      "max_escape": 0.0,
+      "max_cost": 1624.3333333333335,
+      "feasible": false
+    },
+    {
+      "accept": 0.999,
+      "reject": 0.6,
+      "max_review": 0.28724,
+      "max_escape": 0.0,
+      "max_cost": 1654.0,
+      "feasible": false
+    },
+    {
+      "accept": 0.999,
+      "reject": 0.7,
+      "max_review": 0.28523333333333334,
+      "max_escape": 0.0,
+      "max_cost": 1663.7666666666667,
+      "feasible": false
+    },
+    {
+      "accept": 0.999,
+      "reject": 0.8,
+      "max_review": 0.27928,
+      "max_escape": 0.0,
+      "max_cost": 1693.3999999999999,
+      "feasible": false
+    },
+    {
+      "accept": 0.999,
+      "reject": 0.9,
+      "max_review": 0.27135333333333334,
+      "max_escape": 0.0,
+      "max_cost": 1732.9666666666665,
+      "feasible": false
+    },
+    {
+      "accept": 0.999,
+      "reject": 0.95,
+      "max_review": 0.24955999999999998,
+      "max_escape": 0.0,
+      "max_cost": 1841.7999999999997,
+      "feasible": false
+    }
+  ],
+  "evaluation": {
+    "capacity_test": {
+      "prior": {
+        "summary": {
+          "n": 2000,
+          "coverage": 0.9975,
+          "review_rate": 0.0025,
+          "selective_accuracy": 0.9989974937343359,
+          "defect_escape_rate": 0.0,
+          "false_reject_rate": 0.002,
+          "escapes": 0,
+          "false_rejects": 1,
+          "reviews": 5,
+          "good_reviews": 2,
+          "defect_reviews": 3
+        },
+        "projected_review_rate": 0.00398,
+        "projected_escapes_per_10000": 0.0,
+        "projected_false_rejects_per_10000": 19.8,
+        "illustrative_cost_per_10000": 39.699999999999996
+      },
+      "capacity": {
+        "summary": {
+          "n": 2000,
+          "coverage": 0.997,
+          "review_rate": 0.003,
+          "selective_accuracy": 0.9994984954864594,
+          "defect_escape_rate": 0.0,
+          "false_reject_rate": 0.0,
+          "escapes": 0,
+          "false_rejects": 0,
+          "reviews": 6,
+          "good_reviews": 1,
+          "defect_reviews": 5
+        },
+        "projected_review_rate": 0.002013333333333333,
+        "projected_escapes_per_10000": 0.0,
+        "projected_false_rejects_per_10000": 0.0,
+        "illustrative_cost_per_10000": 10.066666666666666
+      }
+    },
+    "capacity_shift": {
+      "prior": {
+        "summary": {
+          "n": 2000,
+          "coverage": 0.9515,
+          "review_rate": 0.0485,
+          "selective_accuracy": 0.9884393063583815,
+          "defect_escape_rate": 0.0033333333333333335,
+          "false_reject_rate": 0.026,
+          "escapes": 5,
+          "false_rejects": 13,
+          "reviews": 97,
+          "good_reviews": 70,
+          "defect_reviews": 27
+        },
+        "projected_review_rate": 0.13878000000000001,
+        "projected_escapes_per_10000": 0.33333333333333337,
+        "projected_false_rejects_per_10000": 257.4,
+        "illustrative_cost_per_10000": 1284.6333333333334
+      },
+      "capacity": {
+        "summary": {
+          "n": 2000,
+          "coverage": 0.97,
+          "review_rate": 0.03,
+          "selective_accuracy": 0.9896907216494846,
+          "defect_escape_rate": 0.008666666666666666,
+          "false_reject_rate": 0.008,
+          "escapes": 13,
+          "false_rejects": 4,
+          "reviews": 60,
+          "good_reviews": 26,
+          "defect_reviews": 34
+        },
+        "projected_review_rate": 0.051706666666666665,
+        "projected_escapes_per_10000": 0.8666666666666667,
+        "projected_false_rejects_per_10000": 79.2,
+        "illustrative_cost_per_10000": 1204.3999999999999
+      }
+    }
+  },
+  "warning": "Exploratory simulated policy; constraints are validation targets, not safety guarantees.",
+  "holdout_checks": {
+    "capacity_test": {
+      "review_cap_met": true,
+      "escape_cap_met": true
+    },
+    "capacity_shift": {
+      "review_cap_met": false,
+      "escape_cap_met": true
+    }
+  }
+}

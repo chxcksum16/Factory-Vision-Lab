@@ -8,6 +8,11 @@ test_mismatch_rejected_before_load (test_batch.BatchTests.test_mismatch_rejected
 test_mixed_files (test_batch.BatchTests.test_mixed_files) ... ok
 test_policy_validation (test_batch.BatchTests.test_policy_validation) ... ok
 test_protect_existing (test_batch.BatchTests.test_protect_existing) ... ok
+test_feasible_thresholds (test_capacity.CapacityTests.test_feasible_thresholds) ... ok
+test_holdout_failure (test_capacity.CapacityTests.test_holdout_failure) ... ok
+test_missing_class_and_limits (test_capacity.CapacityTests.test_missing_class_and_limits) ... ok
+test_no_feasible_policy (test_capacity.CapacityTests.test_no_feasible_policy) ... ok
+test_rare_prevalence_weights (test_capacity.CapacityTests.test_rare_prevalence_weights) ... ok
 test_features_finite (test_factoryvision.DataTests.test_features_finite) ... ok
 test_reproducible_balanced (test_factoryvision.DataTests.test_reproducible_balanced) ... ok
 test_split_distinct (test_factoryvision.DataTests.test_split_distinct) ... ok
@@ -25,6 +30,6 @@ test_inference (test_policy.PolicyTests.test_inference) ... ok
 test_three_way (test_policy.PolicyTests.test_three_way) ... ok
 
 ----------------------------------------------------------------------
-Ran 25 tests in 0.884s
+Ran 30 tests in 0.977s
 
 OK

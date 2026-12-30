@@ -1,0 +1,12 @@
+{
+  "decision": "OK",
+  "predicted_label": "ok",
+  "scores": {
+    "missing_hole": 3e-06,
+    "offset_hole": 5e-06,
+    "ok": 0.999955,
+    "scratch": 3.7e-05
+  },
+  "ok_threshold": 0.85,
+  "warning": "Synthetic-domain prototype; scores are not calibrated real-world probabilities."
+}

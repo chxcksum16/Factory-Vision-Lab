@@ -41,6 +41,7 @@ python -m factoryvision.report
 python -m factoryvision.review
 python -m factoryvision.selective
 python -m factoryvision.audit
+python -m factoryvision.capacity
 python -m unittest discover -s tests -v
 python -m factoryvision.predict examples/scratch_1.png --model results/review_model.joblib --policy results/selective_policy.json
 python -m factoryvision.batch examples --output results/inspection.csv
@@ -60,6 +61,12 @@ Pass explicit image files and/or directories (non-recursive). The report include
 [Example CSV](results/batch_example.csv) and [summary](results/batch_summary.json): 16 inputs, including 12 synthetic components, a blank image, wrong dimensions, an unreadable file and a missing file. This is a functional example, not a benchmark. Do not publish confidential production inputs or reports.
 
 ## Results
+
+### Review-capacity experiment (Round 7)
+
+A separate experimental threshold policy was selected on fresh validation images using an illustrative 1% defect prevalence and 5% projected review cap. On new shifted held-out images, projected review dropped from 13.88% to 5.17%, but conditional defect escape increased from 0.33% to 0.87%. The new policy **missed the 5% held-out review target** and is not the default.
+
+[Capacity experiment report](results/CAPACITY.md) · [Selection and evaluation metrics](results/capacity_metrics.json)
 
 ### Larger frozen-policy audit (Round 6)
 
