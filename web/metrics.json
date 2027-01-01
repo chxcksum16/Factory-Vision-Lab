@@ -1,0 +1,167 @@
+{
+  "dataset": "sklearn load_digits (8x8 real handwritten source, resized; not MNIST)",
+  "seed": 270101,
+  "train_original": 1257,
+  "train_augmented": 7542,
+  "validation": 270,
+  "holdout": 270,
+  "validation_candidates": [
+    {
+      "width": 64,
+      "synthetic_training": false,
+      "digit_accuracy": 0.9888888888888889,
+      "stroke_accuracy": 0.625,
+      "selection_score": 0.8069444444444445
+    },
+    {
+      "width": 64,
+      "synthetic_training": true,
+      "digit_accuracy": 0.9925925925925926,
+      "stroke_accuracy": 0.8275,
+      "selection_score": 0.9100462962962963
+    },
+    {
+      "width": 96,
+      "synthetic_training": true,
+      "digit_accuracy": 0.9962962962962963,
+      "stroke_accuracy": 0.8325,
+      "selection_score": 0.9143981481481482
+    }
+  ],
+  "chosen_width": 96,
+  "synthetic_training": true,
+  "stroke_train": 3000,
+  "stroke_validation": 800,
+  "stroke_challenge_accuracy": 0.818,
+  "stroke_challenge_n": 1500,
+  "holdout_accuracy": 0.9851851851851852,
+  "holdout_coverage": 0.9851851851851852,
+  "holdout_selective_accuracy": 0.9924812030075187,
+  "threshold": 0.9,
+  "augmented_holdout_accuracy": 0.9753086419753086,
+  "augmented_holdout_n": 810,
+  "confusion_matrix": [
+    [
+      27,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      27,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      26,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      28,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      27,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      27,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      27,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      27,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      24,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      26
+    ]
+  ],
+  "model_sha256": "edfacb27a34e57244c59d3ff91e54396811dc69c7feca5220dc1cebfe14a0f1e",
+  "limitations": "8x8 real source; real holdout reused from v1 for comparison, augmented variants correlated. Procedure stroke challenge shares ALT glyph family with validation. No independent canvas writer dataset."
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10171c"><title>Factory Vision Lab | Vision Studio</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body>
+<header class="top"><div class="brand"><span class="mark" aria-hidden="true">FV</span><div><strong>Factory Vision Lab</strong><small>Computer vision studio</small></div></div><nav><a href="#digit">Digit lab</a><a href="#inspection">Inspection samples</a><a href="https://github.com/chxcksum16/Factory-Vision-Lab">Source ↗</a></nav></header>
+<main>
+<section class="intro" id="digit"><div><div class="eyebrow">VISION STUDIO / 01</div><h1>Handwritten digit recognition</h1><p>Write a single digit from 0–9. A trained neural network predicts it locally in your browser.</p></div><div class="status" id="model-status" role="status"><i></i> Loading model…</div></section>
+<div class="workspace">
+<section class="panel draw"><div class="panel-head"><div><h2>Drawing surface</h2><p>Use your mouse, finger or stylus.</p></div><span class="tag">256 × 256</span></div>
+<div class="canvas-wrap"><canvas id="pad" width="256" height="256" aria-label="Draw one handwritten digit"></canvas><span id="hint">Write here</span><span class="corner tl"></span><span class="corner br"></span></div>
+<div class="tools"><button id="undo" disabled>↶ Undo</button><button id="clear">Clear</button><button class="primary" id="predict" disabled>Recognize digit <span>→</span></button></div>
+<div class="brush"><label for="brush">Stroke width</label><input id="brush" type="range" min="8" max="30" value="19"><output id="brush-value">19 px</output></div></section>
+<section class="panel result" aria-live="polite"><div class="panel-head"><div><h2>Model output</h2><p>Neural network · 10 classes</p></div><span class="tag" id="review">WAITING</span></div><div class="prediction"><div><span class="label">PREDICTED DIGIT</span><div id="digit-value">—</div></div><div class="score"><span class="label">MODEL SCORE</span><strong id="confidence">—</strong><span id="latency">Awaiting input</span></div></div>
+<div class="bar-heading"><span>CLASS SCORES</span><span>%</span></div><div id="bars"></div><p id="message" class="message">Draw a digit to see the model's prediction.</p></section>
+<section class="panel process"><div class="panel-head"><div><h2>Input pipeline</h2><p>How the model sees your drawing</p></div></div><div class="pipeline"><div><div class="preview"><canvas id="preview" width="16" height="16" aria-label="Normalized 16 by 16 input"></canvas></div><b>Normalized input</b><small>16 × 16 grayscale</small></div><div class="arrow">→</div><div><div class="net" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><b>MLP inference</b><small>ReLU + softmax</small></div></div><p class="note">Model scores are not calibrated probabilities of correctness. Low scores request another attempt. Draw only one digit.</p><div class="metrics"><span>Held-out accuracy <strong id="accuracy">—</strong></span><span>Test originals <strong id="test-count">—</strong></span></div><p class="tiny">Dataset: scikit-learn's 8×8 handwritten digits, not MNIST. Canvas accuracy has not been independently measured.</p></section>
+</div>
+<section class="inspection" id="inspection"><div class="section-head"><div><div class="eyebrow">VISION STUDIO / 02</div><h2>High-resolution inspection samples</h2><p>Native 256×256 synthetic metal surfaces, with fine machining marks and scratches.</p></div><div class="resolution"><strong>16×</strong><small>the original pixel count</small></div></div><div class="samples">
+<article><img src="assets/ok.png" alt="Synthetic washer with centered hole"><div><span class="ok">OK</span><b>Centered hole</b></div></article>
+<article><img src="assets/missing_hole.png" alt="Synthetic washer with no hole"><div><span class="ng">NG</span><b>Missing hole</b></div></article>
+<article><img src="assets/offset_hole.png" alt="Synthetic washer with offset hole"><div><span class="ng">NG</span><b>Offset hole</b></div></article>
+<article><img src="assets/scratch.png" alt="Synthetic scratched washer"><div><span class="ng">NG</span><b>Surface scratch</b></div></article>
+</div><p class="tiny">Illustrative ground-truth labels, not live inspection predictions. Original 64×64 inspection workflow remains separate.</p></section>
+</main><footer>Factory Vision Lab <span>•</span> Research prototype. No drawings are uploaded or stored.</footer>
+</body></html>
