@@ -126,55 +126,26 @@ The renderer deliberately simplifies lighting, surface materials and defect type
 
 Development is AI-assisted and documented for human review.
 
-## Vision Studio — high-resolution & handwritten digits
+## High-resolution inspection gallery
 
-The original 64×64 OK/NG pipeline is unchanged. The new experimental studio adds:
+The high-resolution extension renders native 128, 256 and 512 pixel grayscale metal components, preserving fine machining marks, thin scratches, and illumination variations. It does not upscale the old 64px samples or alter the legacy model.
 
-- Native 256×256 grayscale component renders (16× the original pixel count), fine machining marks, rims, shadows and thin scratches; 128 and 512 sizes are also supported.
-- A single-digit drawing surface for mouse, stylus and touch. A quantized, trained MLP runs in JavaScript without a server-side model, upload, account or paid API.
-- 16×16 normalized input preview, all ten class scores, confidence-based review, undo, clear and adjustable pen width.
-
-Run on a local computer from the repository root:
-
-```bash
-python -m http.server 8765 --bind 127.0.0.1 --directory web
-# Open http://127.0.0.1:8765
-```
-
-The checked-in JSON contains numeric weights only (no executable serialized model).
-To reproduce the assets and retrain:
+- [Inspection gallery](web/index.html) — four known-label 256px procedural examples and measured paired benchmark.
+- [Benchmark data](results/highres_metrics.json)
+- [High-resolution development log](HIGHRES_PROGRESS.md)
 
 ```bash
 python -m factoryvision.highres
-python -m factoryvision.digits
-# Copy results/digits_metrics.json to web/metrics.json
-python -c "import shutil; shutil.copyfile('results/digits_metrics.json','web/metrics.json')"
-python -m unittest discover -s tests -v
+python -m factoryvision.highres_eval
+python -m http.server 8765 --bind 127.0.0.1 --directory .
+# Open http://127.0.0.1:8765/web/
 ```
 
-See [Digit lab model card](results/DIGITS.md), [metrics](results/digits_metrics.json) and [progress](PROGRESS.md). The four high-resolution sample cards show known procedural labels, **not live inspection predictions**. Increasing rendered resolution does not by itself prove better defect detection. GitHub Pages is not enabled; the app is a local static web application on this branch.
-
-### Native-resolution paired benchmark
-
-On 480 fresh procedural holdout images, comparing retrained 64px and native 256px feature models for the same parts:
-
-| Metric | 64px | Native 256px |
+| Metric (480 new synthetic images) | Retrained 64px | Native 256px |
 |---|---:|---:|
 | Accuracy | 99.17% (476/480) | 99.58% (478/480) |
 | Scratch recall | 97.50% (117/120) | 100% (120/120) |
 | Defect escapes | 3/360 | 0/360 |
 | False rejects | 1/120 | 2/120 |
 
-This is not a comparison to the old historical model; both candidates were retrained on the new renderer. On the shifted subset, total accuracy tied and the native approach exchanged one fewer escape for one extra false reject. This limited synthetic experiment is not proof of production benefit. [Detailed results](results/highres_metrics.json).
-
-```bash
-python -m factoryvision.highres_eval
-```
-
-### Open without a server
-
-```bash
-python -m factoryvision.offline
-```
-
-Open the resulting `vision_studio.html` directly in a browser. It embeds the model and all four images, so no local HTTP server is needed. The file is generated locally. Optional browser check: serve the app as above, install Playwright in your local environment, and run `python tools/browser_smoke.py`. A Node DOM/canvas-double smoke test (`node tools/dom_smoke.cjs`) verifies interaction logic but does not verify actual browser rendering.
+The paired models were retrained on the new renderer; this is not a comparison against the historical model. Shifted subset accuracy tied, with a one-for-one escape/false-reject trade-off. The gallery labels are known synthetic ground truth, not live classifications. Do not use these results as evidence of real production qualification.
