@@ -80,3 +80,18 @@ class StudioPackagingTests(unittest.TestCase):
             self.assertFalse(any("src" in s for s in parser.scripts))
             self.assertTrue(any(s.get("id")=="embedded-model" for s in parser.scripts))
             self.assertFalse(any(s.get("rel")=="stylesheet" for s in parser.links))
+
+class FeedbackTests(unittest.TestCase):
+    def test_local_feedback_validation(self):
+        from tempfile import TemporaryDirectory
+        from factoryvision.feedback import evaluate
+        model=json.loads(Path("web/model.json").read_text())
+        a=np.zeros((16,16));a[3:13,7:9]=1
+        pix=np.rint(a.ravel()*255).astype(int).tolist()
+        pred=int(forward(a.ravel(),model).argmax())
+        data={"schema_version":1,"input_size":16,"samples":[{"label":pred,"pixels":pix},{"label":pred,"pixels":pix}]}
+        with TemporaryDirectory() as d:
+            p=Path(d)/"fixture.json";p.write_text(json.dumps(data))
+            result=evaluate([p]);self.assertEqual(result["n_unique"],1);self.assertEqual(result["accuracy"],1)
+            data["samples"][0]["pixels"][0]=300;p.write_text(json.dumps(data))
+            with self.assertRaises(ValueError):evaluate([p])
