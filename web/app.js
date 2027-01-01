@@ -51,7 +51,9 @@ $("clear").addEventListener("click",()=>{clearTimeout(timer);ctx.clearRect(0,0,2
 $("undo").addEventListener("click",()=>{if(history.length)ctx.putImageData(history.pop(),0,0);clearTimeout(timer);refresh();});
 $("brush").addEventListener("input",()=>{$("brush-value").textContent=$("brush").value+" px";});
 $("predict").addEventListener("click",refresh);
-Promise.all([fetch("model.json").then(r=>{if(!r.ok)throw Error("model missing");return r.json();}),fetch("metrics.json").then(r=>r.ok?r.json():null).catch(()=>null)]).then(([m,metrics])=>{
+const embedded=id=>{const node=document.getElementById(id);return node?JSON.parse(node.textContent):null;};
+const embeddedModel=embedded("embedded-model"),embeddedMetrics=embedded("embedded-metrics");
+Promise.all([embeddedModel?Promise.resolve(embeddedModel):fetch("model.json").then(r=>{if(!r.ok)throw Error("model missing");return r.json();}),embeddedMetrics?Promise.resolve(embeddedMetrics):fetch("metrics.json").then(r=>r.ok?r.json():null).catch(()=>null)]).then(([m,metrics])=>{
   if(m.version!==1||m.size!==16||m.weights[0].length!==256||m.biases.at(-1).length!==10)throw Error("invalid model");
   model=m;$("model-status").classList.add("ready");$("model-status").innerHTML="<i></i> Model ready";
   if(metrics){$("accuracy").textContent=(metrics.holdout_accuracy*100).toFixed(1)+"%";$("test-count").textContent=metrics.holdout;}refresh();

@@ -47,3 +47,36 @@ class DigitTests(unittest.TestCase):
         np.testing.assert_allclose(scores,s,atol=1e-12)
         self.assertAlmostEqual(sum(s),1)
         self.assertEqual(sum(map(sum,metrics["confusion_matrix"])),metrics["holdout"])
+
+class StudioPackagingTests(unittest.TestCase):
+    def test_native_feature_pair(self):
+        from factoryvision.highres_eval import paired_features
+        a=render_highres("scratch",np.random.default_rng(42),256)
+        low,high=paired_features(a)
+        self.assertEqual(low.shape,(42,))
+        self.assertEqual(high.shape,(58,))
+        np.testing.assert_array_equal(high[:42],low)
+        self.assertTrue(np.isfinite(high).all())
+
+    def test_offline_bundle(self):
+        from tempfile import TemporaryDirectory
+        from factoryvision.offline import build
+        from html.parser import HTMLParser
+        class Parser(HTMLParser):
+            def __init__(self):
+                super().__init__();self.images=[];self.scripts=[];self.links=[]
+            def handle_starttag(self,tag,attrs):
+                a=dict(attrs)
+                if tag=="img":self.images.append(a.get("src",""))
+                if tag=="script":self.scripts.append(a)
+                if tag=="link":self.links.append(a)
+        with TemporaryDirectory() as d:
+            a=Path(d)/"a.html";b=Path(d)/"b.html"
+            build(output=a);build(output=b)
+            self.assertEqual(a.read_bytes(),b.read_bytes())
+            parser=Parser();parser.feed(a.read_text())
+            self.assertEqual(len(parser.images),4)
+            self.assertTrue(all(s.startswith("data:image/png;base64,") for s in parser.images))
+            self.assertFalse(any("src" in s for s in parser.scripts))
+            self.assertTrue(any(s.get("id")=="embedded-model" for s in parser.scripts))
+            self.assertFalse(any(s.get("rel")=="stylesheet" for s in parser.links))

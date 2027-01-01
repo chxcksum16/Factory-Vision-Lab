@@ -153,3 +153,28 @@ python -m unittest discover -s tests -v
 ```
 
 See [Digit lab model card](results/DIGITS.md), [metrics](results/digits_metrics.json) and [progress](PROGRESS.md). The four high-resolution sample cards show known procedural labels, **not live inspection predictions**. Increasing rendered resolution does not by itself prove better defect detection. GitHub Pages is not enabled; the app is a local static web application on this branch.
+
+### Native-resolution paired benchmark
+
+On 480 fresh procedural holdout images, comparing retrained 64px and native 256px feature models for the same parts:
+
+| Metric | 64px | Native 256px |
+|---|---:|---:|
+| Accuracy | 99.17% (476/480) | 99.58% (478/480) |
+| Scratch recall | 97.50% (117/120) | 100% (120/120) |
+| Defect escapes | 3/360 | 0/360 |
+| False rejects | 1/120 | 2/120 |
+
+This is not a comparison to the old historical model; both candidates were retrained on the new renderer. On the shifted subset, total accuracy tied and the native approach exchanged one fewer escape for one extra false reject. This limited synthetic experiment is not proof of production benefit. [Detailed results](results/highres_metrics.json).
+
+```bash
+python -m factoryvision.highres_eval
+```
+
+### Open without a server
+
+```bash
+python -m factoryvision.offline
+```
+
+Open the resulting `vision_studio.html` directly in a browser. It embeds the model and all four images, so no local HTTP server is needed. The file is generated locally. Optional browser check: serve the app as above, install Playwright in your local environment, and run `python tools/browser_smoke.py`. A Node DOM/canvas-double smoke test (`node tools/dom_smoke.cjs`) verifies interaction logic but does not verify actual browser rendering.
