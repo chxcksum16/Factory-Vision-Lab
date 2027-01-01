@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Factory Vision Lab | Inspection Gallery</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="brand"><span class="mark">FV</span><div><strong>Factory Vision Lab</strong><small>Visual quality inspection</small></div></div><nav><a href="#samples">Samples</a><a href="#benchmark">Benchmark</a><a href="https://github.com/chxcksum16/Factory-Vision-Lab">Source ↗</a></nav></header>
+<main>
+<section class="intro"><div><h1>High-resolution inspection gallery</h1><p>Explore native grayscale renders of a fictional metal washer. Each image carries its known procedural label, not a live prediction.</p></div><div class="resolution"><strong>256 × 256</strong><small>16× the original pixel count</small></div></section>
+<section id="samples" aria-label="Synthetic inspection samples" class="samples">
+<article><a href="assets/ok.png"><img src="assets/ok.png" alt="Metal washer with centered hole"></a><div><span class="ok">OK</span><b>Centered hole</b></div></article>
+<article><a href="assets/missing_hole.png"><img src="assets/missing_hole.png" alt="Metal washer with missing hole"></a><div><span class="ng">NG</span><b>Missing hole</b></div></article>
+<article><a href="assets/offset_hole.png"><img src="assets/offset_hole.png" alt="Metal washer with an offset hole"></a><div><span class="ng">NG</span><b>Offset hole</b></div></article>
+<article><a href="assets/scratch.png"><img src="assets/scratch.png" alt="Metal washer with visible scratch"></a><div><span class="ng">NG</span><b>Surface scratch</b></div></article>
+</section>
+<section id="benchmark" class="benchmark"><div class="section-title"><div><h2>Paired resolution comparison</h2><p>480 independent synthetic test images · same rendered parts · separately trained models</p></div><a href="../results/highres_metrics.json">Metrics JSON</a></div>
+<div class="table-wrap"><table><thead><tr><th>Metric</th><th>64 px</th><th>Native 256 px</th></tr></thead><tbody><tr><th>Accuracy</th><td>99.17%<small>476 / 480</small></td><td>99.58%<small>478 / 480</small></td></tr><tr><th>Scratch recall</th><td>97.50%<small>117 / 120</small></td><td>100%<small>120 / 120</small></td></tr><tr><th>Defect escapes</th><td>3 / 360</td><td>0 / 360</td></tr><tr><th>False rejects</th><td>1 / 120</td><td>2 / 120</td></tr></tbody></table></div>
+<p class="note">Higher resolution recovered three previously missed scratches, but produced one additional false reject. Synthetic benchmark only; zero observed escapes does not establish zero operational risk.</p></section>
+</main><footer>Factory Vision Lab · Educational research prototype</footer></body></html>

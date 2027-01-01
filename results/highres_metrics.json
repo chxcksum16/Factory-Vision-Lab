@@ -1,0 +1,175 @@
+{
+  "seeds": {
+    "train": 270120,
+    "validation": 270121,
+    "test": 270122
+  },
+  "labels": [
+    "ok",
+    "missing_hole",
+    "offset_hole",
+    "scratch"
+  ],
+  "train_per_class_per_domain": 100,
+  "validation_per_class_per_domain": 35,
+  "test_per_class_per_domain": 60,
+  "validation": {
+    "64px": {
+      "accuracy": 0.9964285714285714,
+      "chosen_leaf": 1,
+      "candidate_accuracy": {
+        "1": 0.9964285714285714,
+        "3": 0.9892857142857143,
+        "6": 0.9857142857142858
+      }
+    },
+    "native256px": {
+      "accuracy": 0.9964285714285714,
+      "chosen_leaf": 1,
+      "candidate_accuracy": {
+        "1": 0.9964285714285714,
+        "3": 0.9928571428571429,
+        "6": 0.9892857142857143
+      }
+    }
+  },
+  "test": {
+    "64px": {
+      "nominal": {
+        "n": 240,
+        "accuracy": 0.9875,
+        "defect_escapes": 2,
+        "false_rejects": 1,
+        "scratch_recall": 0.9666666666666667,
+        "confusion": [
+          [
+            59,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            60,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            60,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            58
+          ]
+        ]
+      },
+      "shifted": {
+        "n": 240,
+        "accuracy": 0.9958333333333333,
+        "defect_escapes": 1,
+        "false_rejects": 0,
+        "scratch_recall": 0.9833333333333333,
+        "confusion": [
+          [
+            60,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            60,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            60,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            59
+          ]
+        ]
+      }
+    },
+    "native256px": {
+      "nominal": {
+        "n": 240,
+        "accuracy": 0.9958333333333333,
+        "defect_escapes": 0,
+        "false_rejects": 1,
+        "scratch_recall": 1.0,
+        "confusion": [
+          [
+            59,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            60,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            60,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            60
+          ]
+        ]
+      },
+      "shifted": {
+        "n": 240,
+        "accuracy": 0.9958333333333333,
+        "defect_escapes": 0,
+        "false_rejects": 1,
+        "scratch_recall": 1.0,
+        "confusion": [
+          [
+            59,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            60,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            60,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            60
+          ]
+        ]
+      }
+    }
+  },
+  "limitation": "Paired synthetic renderer only; no real factory photos, threshold policy or production recommendation. The 64px baseline is retrained here, not the historical model."
+}
